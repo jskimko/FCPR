@@ -1,0 +1,10 @@
+cpr 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 COLS=8 METHOD=fused_cp WARMUP=20 ITERS=30 path=CPR step=0 build=cpr
+cpr-t 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 COLS=8 METHOD=ctrlpkt PARALLEL=0 WARMUP=20 ITERS=30 path=CPR-T step=1 build=cpr-t
+cpr-r 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 COLS=8 METHOD=ctrlpkt PARALLEL=0 SORT=on WARMUP=20 ITERS=30 path=CPR-R step=2 build=cpr-r
+cpr-c 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 COLS=8 METHOD=ctrlpkt PARALLEL=1 PROBE_COLSEQ=1 WARMUP=20 ITERS=30 path=CPR-C step=3 build=cpr-c
+cpr-p 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 COLS=8 METHOD=ctrlpkt PARALLEL=1 WARMUP=20 ITERS=30 path=CPR-P step=4 build=cpr-p
+cpr-g 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 COLS=8 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 WARMUP=20 ITERS=30 path=CPR-G step=5 build=cpr-g
+cpr-m1 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 COLS=8 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=column WARMUP=20 ITERS=30 path=CPR-M1 step=6 build=cpr-m1
+cpr-m8 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 COLS=8 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=span WARMUP=20 ITERS=30 path=CPR-M8 step=6 build=cpr-m8
+cte-run-only 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=fused_bw COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=8 pad=0 kind=run-only build=cte-run-only
+cpr-m1-run-only 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=column COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CPR-M1 mcast=column cols=8 pad=0 kind=run-only build=cpr-m1-run-only

@@ -1,0 +1,32 @@
+slope load_words_w1 0=tc_w1_base 2048=tc_w1_W2048_K1 8192=tc_w1_W8192_K1 16048=tc_w1_W16048_K1
+slope load_records_w1 1=tc_w1_W2048_K1 4=tc_w1_W2048_K4 16=tc_w1_W2048_K16
+slope later_load_w1 0=rl_w1_R0 2=rl_w1_R2 8=rl_w1_R8 32=rl_w1_R32
+skip_first_and_later_w1 rl_w1_R0 nop_w1
+slope load_words_w2 0=tc_w2_base 2048=tc_w2_W2048_K1 8192=tc_w2_W8192_K1 16048=tc_w2_W16048_K1
+slope load_records_w2 1=tc_w2_W2048_K1 4=tc_w2_W2048_K4 16=tc_w2_W2048_K16
+slope later_load_w2 0=rl_w2_R0 2=rl_w2_R2 8=rl_w2_R8 32=rl_w2_R32
+skip_first_and_later_w2 rl_w2_R0 nop_w2
+slope load_words_w3 0=tc_w3_base 2048=tc_w3_W2048_K1 8192=tc_w3_W8192_K1 16048=tc_w3_W16048_K1
+slope load_records_w3 1=tc_w3_W2048_K1 4=tc_w3_W2048_K4 16=tc_w3_W2048_K16
+slope later_load_w3 0=rl_w3_R0 2=rl_w3_R2 8=rl_w3_R8 32=rl_w3_R32
+skip_first_and_later_w3 rl_w3_R0 nop_w3
+slope load_words_w4 0=tc_w4_base 2048=tc_w4_W2048_K1 8192=tc_w4_W8192_K1 16048=tc_w4_W16048_K1
+slope load_records_w4 1=tc_w4_W2048_K1 4=tc_w4_W2048_K4 16=tc_w4_W2048_K16
+slope later_load_w4 0=rl_w4_R0 2=rl_w4_R2 8=rl_w4_R8 32=rl_w4_R32
+skip_first_and_later_w4 rl_w4_R0 nop_w4
+slope load_words_w5 0=tc_w5_base 2048=tc_w5_W2048_K1 8192=tc_w5_W8192_K1 16048=tc_w5_W16048_K1
+slope load_records_w5 1=tc_w5_W2048_K1 4=tc_w5_W2048_K4 16=tc_w5_W2048_K16
+slope later_load_w5 0=rl_w5_R0 2=rl_w5_R2 8=rl_w5_R8 32=rl_w5_R32
+skip_first_and_later_w5 rl_w5_R0 nop_w5
+slope load_words_w6 0=tc_w6_base 2048=tc_w6_W2048_K1 8192=tc_w6_W8192_K1 16048=tc_w6_W16048_K1
+slope load_records_w6 1=tc_w6_W2048_K1 4=tc_w6_W2048_K4 16=tc_w6_W2048_K16
+slope later_load_w6 0=rl_w6_R0 2=rl_w6_R2 8=rl_w6_R8 32=rl_w6_R32
+skip_first_and_later_w6 rl_w6_R0 nop_w6
+slope load_words_w7 0=tc_w7_base 2048=tc_w7_W2048_K1 8192=tc_w7_W8192_K1 16048=tc_w7_W16048_K1
+slope load_records_w7 1=tc_w7_W2048_K1 4=tc_w7_W2048_K4 16=tc_w7_W2048_K16
+slope later_load_w7 0=rl_w7_R0 2=rl_w7_R2 8=rl_w7_R8 32=rl_w7_R32
+skip_first_and_later_w7 rl_w7_R0 nop_w7
+slope load_words_w8 0=tc_w8_base 2048=tc_w8_W2048_K1 8192=tc_w8_W8192_K1 16048=tc_w8_W16048_K1
+slope load_records_w8 1=tc_w8_W2048_K1 4=tc_w8_W2048_K4 16=tc_w8_W2048_K16
+slope later_load_w8 0=rl_w8_R0 2=rl_w8_R2 8=rl_w8_R8 32=rl_w8_R32
+skip_first_and_later_w8 rl_w8_R0 nop_w8

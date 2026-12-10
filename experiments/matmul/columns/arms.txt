@@ -1,0 +1,71 @@
+cpr-g_C1 17-whole-array-matmul COLS=1 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=1 build=cpr-g_C1
+cpr-m1_C1 17-whole-array-matmul COLS=1 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=column WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M1 mcast=column cols=1 width=1 build=cpr-m1_C1
+cpr-g-run-only_C1 17-whole-array-matmul COLS=1 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=1 kind=run-only build=cpr-g-run-only_C1
+cte-t-run-only_C1 17-whole-array-matmul COLS=1 NUM=1 METHOD=write32 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=1 kind=run-only build=cte-t-run-only_C1
+cte_C1 17-whole-array-matmul COLS=1 NUM=2 METHOD=fused_bw WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=1 build=cte_C1
+cte-t_C1 17-whole-array-matmul COLS=1 NUM=1 METHOD=write32 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=1 build=cte-t_C1
+cte-run-only_C1 17-whole-array-matmul COLS=1 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=1 kind=run-only build=cte-run-only_C1
+cpr-g_C2 17-whole-array-matmul COLS=2 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=2 build=cpr-g_C2
+cpr-m1_C2 17-whole-array-matmul COLS=2 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=column WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M1 mcast=column cols=2 width=1 build=cpr-m1_C2
+cpr-m2_C2 17-whole-array-matmul COLS=2 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=span SPAN_GROUPS=0-1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M2 mcast=span cols=2 width=2 build=cpr-m2_C2
+cpr-g-run-only_C2 17-whole-array-matmul COLS=2 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=2 kind=run-only build=cpr-g-run-only_C2
+cte-t-run-only_C2 17-whole-array-matmul COLS=2 NUM=1 METHOD=write32 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=2 kind=run-only build=cte-t-run-only_C2
+cte_C2 17-whole-array-matmul COLS=2 NUM=2 METHOD=fused_bw WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=2 build=cte_C2
+cte-t_C2 17-whole-array-matmul COLS=2 NUM=1 METHOD=write32 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=2 build=cte-t_C2
+cte-run-only_C2 17-whole-array-matmul COLS=2 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=2 kind=run-only build=cte-run-only_C2
+cpr-g_C4 17-whole-array-matmul COLS=4 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=4 build=cpr-g_C4
+cpr-m1_C4 17-whole-array-matmul COLS=4 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=column WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M1 mcast=column cols=4 width=1 build=cpr-m1_C4
+cpr-m4_C4 17-whole-array-matmul COLS=4 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=span SPAN_GROUPS=0-3 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M4 mcast=span cols=4 width=4 build=cpr-m4_C4
+cpr-g-run-only_C4 17-whole-array-matmul COLS=4 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=4 kind=run-only build=cpr-g-run-only_C4
+cte-t-run-only_C4 17-whole-array-matmul COLS=4 NUM=1 METHOD=write32 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=4 kind=run-only build=cte-t-run-only_C4
+cte_C4 17-whole-array-matmul COLS=4 NUM=2 METHOD=fused_bw WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=4 build=cte_C4
+cte-t_C4 17-whole-array-matmul COLS=4 NUM=1 METHOD=write32 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=4 build=cte-t_C4
+cte-run-only_C4 17-whole-array-matmul COLS=4 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=4 kind=run-only build=cte-run-only_C4
+cpr-g_C5 17-whole-array-matmul COLS=5 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=5 build=cpr-g_C5
+cpr-m1_C5 17-whole-array-matmul COLS=5 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=column WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M1 mcast=column cols=5 width=1 build=cpr-m1_C5
+cpr-m5_C5 17-whole-array-matmul COLS=5 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=span SPAN_GROUPS=0-4 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M5 mcast=span cols=5 width=5 build=cpr-m5_C5
+cpr-g-run-only_C5 17-whole-array-matmul COLS=5 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=5 kind=run-only build=cpr-g-run-only_C5
+cte-t-run-only_C5 17-whole-array-matmul COLS=5 NUM=1 METHOD=write32 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=5 kind=run-only build=cte-t-run-only_C5
+cte_C5 17-whole-array-matmul COLS=5 NUM=2 METHOD=fused_bw WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=5 build=cte_C5
+cte-t_C5 17-whole-array-matmul COLS=5 NUM=1 METHOD=write32 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=5 build=cte-t_C5
+cte-run-only_C5 17-whole-array-matmul COLS=5 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=5 kind=run-only build=cte-run-only_C5
+cpr-g_C6 17-whole-array-matmul COLS=6 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=6 build=cpr-g_C6
+cpr-m1_C6 17-whole-array-matmul COLS=6 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=column WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M1 mcast=column cols=6 width=1 build=cpr-m1_C6
+cpr-m6_C6 17-whole-array-matmul COLS=6 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=span SPAN_GROUPS=0-5 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M6 mcast=span cols=6 width=6 build=cpr-m6_C6
+cpr-g-run-only_C6 17-whole-array-matmul COLS=6 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=6 kind=run-only build=cpr-g-run-only_C6
+cte-t-run-only_C6 17-whole-array-matmul COLS=6 NUM=1 METHOD=write32 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=6 kind=run-only build=cte-t-run-only_C6
+cte_C6 17-whole-array-matmul COLS=6 NUM=2 METHOD=fused_bw WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=6 build=cte_C6
+cte-t_C6 17-whole-array-matmul COLS=6 NUM=1 METHOD=write32 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=6 build=cte-t_C6
+cte-run-only_C6 17-whole-array-matmul COLS=6 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=6 kind=run-only build=cte-run-only_C6
+cpr-g_C7 17-whole-array-matmul COLS=7 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=7 build=cpr-g_C7
+cpr-m1_C7 17-whole-array-matmul COLS=7 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=column WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M1 mcast=column cols=7 width=1 build=cpr-m1_C7
+cpr-m7_C7 17-whole-array-matmul COLS=7 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=span SPAN_GROUPS=0-6 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M7 mcast=span cols=7 width=7 build=cpr-m7_C7
+cpr-g-run-only_C7 17-whole-array-matmul COLS=7 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=7 kind=run-only build=cpr-g-run-only_C7
+cte-t-run-only_C7 17-whole-array-matmul COLS=7 NUM=1 METHOD=write32 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=7 kind=run-only build=cte-t-run-only_C7
+cte_C7 17-whole-array-matmul COLS=7 NUM=2 METHOD=fused_bw WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=7 build=cte_C7
+cte-t_C7 17-whole-array-matmul COLS=7 NUM=1 METHOD=write32 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=7 build=cte-t_C7
+cte-run-only_C7 17-whole-array-matmul COLS=7 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=7 kind=run-only build=cte-run-only_C7
+cpr-g_C8 17-whole-array-matmul COLS=8 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=8 build=cpr-g_C8
+cpr-m1_C8 17-whole-array-matmul COLS=8 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=column WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M1 mcast=column cols=8 width=1 build=cpr-m1_C8
+cpr-m2_C8 17-whole-array-matmul COLS=8 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=span SPAN_GROUPS=0-1/2-3/4-5/6-7 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M2 mcast=span cols=8 width=2 build=cpr-m2_C8
+cpr-m4_C8 17-whole-array-matmul COLS=8 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=span SPAN_GROUPS=0-3/4-7 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M4 mcast=span cols=8 width=4 build=cpr-m4_C8
+cpr-m8_C8 17-whole-array-matmul COLS=8 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=span SPAN_GROUPS=0-7 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-M8 mcast=span cols=8 width=8 build=cpr-m8_C8
+cpr-g-run-only_C8 17-whole-array-matmul COLS=8 NUM=1 METHOD=ctrlpkt PARALLEL_SHIMS=1 MERGE_ENABLE=1 CTRL_MCAST=off DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CPR-G mcast=off cols=8 kind=run-only build=cpr-g-run-only_C8
+cte-t-run-only_C8 17-whole-array-matmul COLS=8 NUM=1 METHOD=write32 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=8 kind=run-only build=cte-t-run-only_C8
+cte_C8 17-whole-array-matmul COLS=8 NUM=2 METHOD=fused_bw WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=8 build=cte_C8
+cte-t_C8 17-whole-array-matmul COLS=8 NUM=1 METHOD=write32 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE-T cols=8 build=cte-t_C8
+cte-run-only_C8 17-whole-array-matmul COLS=8 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=8 kind=run-only build=cte-run-only_C8
+rte_C1 17-whole-array-matmul COLS=1 NUM=2 METHOD=fused_lp WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=RTE cols=1 build=rte_C1
+cte-run-only-with-rte_C1 17-whole-array-matmul COLS=1 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=1 kind=run-only build=cte-run-only_C1
+rte_C2 17-whole-array-matmul COLS=2 NUM=2 METHOD=fused_lp WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=RTE cols=2 build=rte_C2
+cte-run-only-with-rte_C2 17-whole-array-matmul COLS=2 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=2 kind=run-only build=cte-run-only_C2
+rte_C4 17-whole-array-matmul COLS=4 NUM=2 METHOD=fused_lp WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=RTE cols=4 build=rte_C4
+cte-run-only-with-rte_C4 17-whole-array-matmul COLS=4 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=4 kind=run-only build=cte-run-only_C4
+rte_C5 17-whole-array-matmul COLS=5 NUM=2 METHOD=fused_lp WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=RTE cols=5 build=rte_C5
+cte-run-only-with-rte_C5 17-whole-array-matmul COLS=5 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=5 kind=run-only build=cte-run-only_C5
+rte_C6 17-whole-array-matmul COLS=6 NUM=2 METHOD=fused_lp WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=RTE cols=6 build=rte_C6
+cte-run-only-with-rte_C6 17-whole-array-matmul COLS=6 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=6 kind=run-only build=cte-run-only_C6
+rte_C7 17-whole-array-matmul COLS=7 NUM=2 METHOD=fused_lp WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=RTE cols=7 build=rte_C7
+cte-run-only-with-rte_C7 17-whole-array-matmul COLS=7 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=7 kind=run-only build=cte-run-only_C7
+rte_C8 17-whole-array-matmul COLS=8 NUM=2 METHOD=fused_lp WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=RTE cols=8 build=rte_C8
+cte-run-only-with-rte_C8 17-whole-array-matmul COLS=8 NUM=2 METHOD=fused_bw DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 MM_M=128 MM_K=128 path=CTE cols=8 kind=run-only build=cte-run-only_C8

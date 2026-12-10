@@ -1,0 +1,2 @@
+slope per_entry 1=entries:l1 2=entries:l2 4=entries:l4 16=entries:l16 64=entries:l64 322=entries:l322
+runlist_one entries:l1 entries:nop

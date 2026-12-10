@@ -1,0 +1,8 @@
+#!/bin/bash
+# Runs the real aiecc and appends `<start> <end> <exit code> <cwd> :: <args>` to $AIECC_TIMING_LOG.
+# experiment.py puts this directory first on PATH.
+t0=$(date +%s.%N)
+"$AIECC_REAL" "$@"
+rc=$?
+echo "$t0 $(date +%s.%N) $rc $PWD :: $*" >> "$AIECC_TIMING_LOG"
+exit $rc

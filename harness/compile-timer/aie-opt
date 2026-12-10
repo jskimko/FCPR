@@ -1,0 +1,3 @@
+#!/bin/bash
+# IRON looks for aie-opt next to aiecc, so point it at the real one.
+exec "$(dirname "$AIECC_REAL")/aie-opt" "$@"

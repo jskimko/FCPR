@@ -1,0 +1,33 @@
+rte_pad20KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=5120 METHOD=loadpdi COLS=8 WARMUP=20 ITERS=30 path=RTE cols=8 pad=5120 build=rte_pad20KB
+cte_pad20KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=5120 METHOD=fused_bw COLS=8 WARMUP=20 ITERS=30 path=CTE cols=8 pad=5120 build=cte_pad20KB
+cte-t_pad20KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=5120 METHOD=write32 COLS=8 WARMUP=20 ITERS=30 path=CTE-T cols=8 pad=5120 build=cte-t_pad20KB
+cpr_pad20KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=5120 METHOD=fused_cp COLS=8 WARMUP=20 ITERS=30 path=CPR cols=8 pad=5120 build=cpr_pad20KB
+cpr-g_pad20KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=5120 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 COLS=8 WARMUP=20 ITERS=30 path=CPR-G mcast=off cols=8 pad=5120 build=cpr-g_pad20KB
+cpr-m1_pad20KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=5120 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=column COLS=8 WARMUP=20 ITERS=30 path=CPR-M1 mcast=column cols=8 pad=5120 build=cpr-m1_pad20KB
+cpr-m8_pad20KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=5120 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=span COLS=8 WARMUP=20 ITERS=30 path=CPR-M8 mcast=span cols=8 pad=5120 build=cpr-m8_pad20KB
+cte-run-only_pad20KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=5120 METHOD=fused_bw COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=8 pad=5120 kind=run-only build=cte-run-only_pad20KB
+cpr-m2_pad20KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=5120 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=span COLS=8 SPAN_GROUPS=0-1/2-3/4-5/6-7 WARMUP=20 ITERS=30 path=CPR-M2 mcast=span cols=8 pad=5120 width=2 build=cpr-m2_pad20KB
+cpr-m4_pad20KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=5120 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=span COLS=8 SPAN_GROUPS=0-3/4-7 WARMUP=20 ITERS=30 path=CPR-M4 mcast=span cols=8 pad=5120 width=4 build=cpr-m4_pad20KB
+cpr-m1-run-only_pad20KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=5120 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=column COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CPR-M1 mcast=column cols=8 pad=5120 kind=run-only build=cpr-m1-run-only_pad20KB
+rte_pad36KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=9216 METHOD=loadpdi COLS=8 WARMUP=20 ITERS=30 path=RTE cols=8 pad=9216 build=rte_pad36KB
+cte_pad36KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=9216 METHOD=fused_bw COLS=8 WARMUP=20 ITERS=30 path=CTE cols=8 pad=9216 build=cte_pad36KB
+cte-t_pad36KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=9216 METHOD=write32 COLS=8 WARMUP=20 ITERS=30 path=CTE-T cols=8 pad=9216 build=cte-t_pad36KB
+cpr_pad36KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=9216 METHOD=fused_cp COLS=8 WARMUP=20 ITERS=30 path=CPR cols=8 pad=9216 build=cpr_pad36KB
+cpr-g_pad36KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=9216 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 COLS=8 WARMUP=20 ITERS=30 path=CPR-G mcast=off cols=8 pad=9216 build=cpr-g_pad36KB
+cpr-m1_pad36KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=9216 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=column COLS=8 WARMUP=20 ITERS=30 path=CPR-M1 mcast=column cols=8 pad=9216 build=cpr-m1_pad36KB
+cpr-m8_pad36KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=9216 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=span COLS=8 WARMUP=20 ITERS=30 path=CPR-M8 mcast=span cols=8 pad=9216 build=cpr-m8_pad36KB
+cte-run-only_pad36KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=9216 METHOD=fused_bw COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=8 pad=9216 kind=run-only build=cte-run-only_pad36KB
+cpr-m2_pad36KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=9216 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=span COLS=8 SPAN_GROUPS=0-1/2-3/4-5/6-7 WARMUP=20 ITERS=30 path=CPR-M2 mcast=span cols=8 pad=9216 width=2 build=cpr-m2_pad36KB
+cpr-m4_pad36KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=9216 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=span COLS=8 SPAN_GROUPS=0-3/4-7 WARMUP=20 ITERS=30 path=CPR-M4 mcast=span cols=8 pad=9216 width=4 build=cpr-m4_pad36KB
+cpr-m1-run-only_pad36KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=9216 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=column COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CPR-M1 mcast=column cols=8 pad=9216 kind=run-only build=cpr-m1-run-only_pad36KB
+rte_pad60KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=15360 METHOD=loadpdi COLS=8 WARMUP=20 ITERS=30 path=RTE cols=8 pad=15360 build=rte_pad60KB
+cte_pad60KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=15360 METHOD=fused_bw COLS=8 WARMUP=20 ITERS=30 path=CTE cols=8 pad=15360 build=cte_pad60KB
+cte-t_pad60KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=15360 METHOD=write32 COLS=8 WARMUP=20 ITERS=30 path=CTE-T cols=8 pad=15360 build=cte-t_pad60KB
+cpr_pad60KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=15360 METHOD=fused_cp COLS=8 WARMUP=20 ITERS=30 path=CPR cols=8 pad=15360 build=cpr_pad60KB
+cpr-g_pad60KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=15360 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 COLS=8 WARMUP=20 ITERS=30 path=CPR-G mcast=off cols=8 pad=15360 build=cpr-g_pad60KB
+cpr-m1_pad60KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=15360 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=column COLS=8 WARMUP=20 ITERS=30 path=CPR-M1 mcast=column cols=8 pad=15360 build=cpr-m1_pad60KB
+cpr-m8_pad60KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=15360 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=span COLS=8 WARMUP=20 ITERS=30 path=CPR-M8 mcast=span cols=8 pad=15360 build=cpr-m8_pad60KB
+cte-run-only_pad60KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=15360 METHOD=fused_bw COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=8 pad=15360 kind=run-only build=cte-run-only_pad60KB
+cpr-m2_pad60KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=15360 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=span COLS=8 SPAN_GROUPS=0-1/2-3/4-5/6-7 WARMUP=20 ITERS=30 path=CPR-M2 mcast=span cols=8 pad=15360 width=2 build=cpr-m2_pad60KB
+cpr-m4_pad60KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=15360 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=span COLS=8 SPAN_GROUPS=0-3/4-7 WARMUP=20 ITERS=30 path=CPR-M4 mcast=span cols=8 pad=15360 width=4 build=cpr-m4_pad60KB
+cpr-m1-run-only_pad60KB 18-reconfig-scaling ROWS=4 NUM=8 PAD=15360 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=column COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CPR-M1 mcast=column cols=8 pad=15360 kind=run-only build=cpr-m1-run-only_pad60KB

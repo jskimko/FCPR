@@ -1,0 +1,2071 @@
+{
+ "experiment": "matmul/columns",
+ "run_id": "20261008T130118Z-s1",
+ "session": "s1",
+ "started": "2026-10-08T13:01:18.386152+00:00",
+ "conf": {
+  "pmode": "performance",
+  "pregap_us": "0",
+  "validate": "1",
+  "cpus": "5",
+  "irq_cpu": "5",
+  "reps": "20",
+  "seed": "7305",
+  "governor": "performance"
+ },
+ "arms_filter": null,
+ "arms": [
+  {
+   "label": "cpr-g_C1",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=1",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "1",
+    "build": "cpr-g_C1"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "1",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m1_C1",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=1",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=column",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M1",
+    "mcast": "column",
+    "cols": "1",
+    "width": "1",
+    "build": "cpr-m1_C1"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "1",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-g-run-only_C1",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=1",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "1",
+    "kind": "run-only",
+    "build": "cpr-g-run-only_C1"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "1",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte-t-run-only_C1",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=1",
+    "NUM=1",
+    "METHOD=write32",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "1",
+    "kind": "run-only",
+    "build": "cte-t-run-only_C1"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "1",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte_C1",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=1",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "1",
+    "build": "cte_C1"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "1",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-t_C1",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=1",
+    "NUM=1",
+    "METHOD=write32",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "1",
+    "build": "cte-t_C1"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "1",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-run-only_C1",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=1",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "1",
+    "kind": "run-only",
+    "build": "cte-run-only_C1"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "1",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cpr-g_C2",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=2",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "2",
+    "build": "cpr-g_C2"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "2",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m1_C2",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=2",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=column",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M1",
+    "mcast": "column",
+    "cols": "2",
+    "width": "1",
+    "build": "cpr-m1_C2"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "2",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m2_C2",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=2",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=span",
+    "SPAN_GROUPS=0-1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M2",
+    "mcast": "span",
+    "cols": "2",
+    "width": "2",
+    "build": "cpr-m2_C2"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "2",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-g-run-only_C2",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=2",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "2",
+    "kind": "run-only",
+    "build": "cpr-g-run-only_C2"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "2",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte-t-run-only_C2",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=2",
+    "NUM=1",
+    "METHOD=write32",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "2",
+    "kind": "run-only",
+    "build": "cte-t-run-only_C2"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "2",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte_C2",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=2",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "2",
+    "build": "cte_C2"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "2",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-t_C2",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=2",
+    "NUM=1",
+    "METHOD=write32",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "2",
+    "build": "cte-t_C2"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "2",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-run-only_C2",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=2",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "2",
+    "kind": "run-only",
+    "build": "cte-run-only_C2"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "2",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cpr-g_C4",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=4",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "4",
+    "build": "cpr-g_C4"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "4",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m1_C4",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=4",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=column",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M1",
+    "mcast": "column",
+    "cols": "4",
+    "width": "1",
+    "build": "cpr-m1_C4"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "4",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m4_C4",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=4",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=span",
+    "SPAN_GROUPS=0-3",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M4",
+    "mcast": "span",
+    "cols": "4",
+    "width": "4",
+    "build": "cpr-m4_C4"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "4",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-g-run-only_C4",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=4",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "4",
+    "kind": "run-only",
+    "build": "cpr-g-run-only_C4"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "4",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte-t-run-only_C4",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=4",
+    "NUM=1",
+    "METHOD=write32",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "4",
+    "kind": "run-only",
+    "build": "cte-t-run-only_C4"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "4",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte_C4",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=4",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "4",
+    "build": "cte_C4"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "4",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-t_C4",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=4",
+    "NUM=1",
+    "METHOD=write32",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "4",
+    "build": "cte-t_C4"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "4",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-run-only_C4",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=4",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "4",
+    "kind": "run-only",
+    "build": "cte-run-only_C4"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "4",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cpr-g_C5",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=5",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "5",
+    "build": "cpr-g_C5"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "5",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m1_C5",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=5",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=column",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M1",
+    "mcast": "column",
+    "cols": "5",
+    "width": "1",
+    "build": "cpr-m1_C5"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "5",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m5_C5",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=5",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=span",
+    "SPAN_GROUPS=0-4",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M5",
+    "mcast": "span",
+    "cols": "5",
+    "width": "5",
+    "build": "cpr-m5_C5"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "5",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-g-run-only_C5",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=5",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "5",
+    "kind": "run-only",
+    "build": "cpr-g-run-only_C5"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "5",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte-t-run-only_C5",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=5",
+    "NUM=1",
+    "METHOD=write32",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "5",
+    "kind": "run-only",
+    "build": "cte-t-run-only_C5"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "5",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte_C5",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=5",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "5",
+    "build": "cte_C5"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "5",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-t_C5",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=5",
+    "NUM=1",
+    "METHOD=write32",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "5",
+    "build": "cte-t_C5"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "5",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-run-only_C5",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=5",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "5",
+    "kind": "run-only",
+    "build": "cte-run-only_C5"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "5",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cpr-g_C6",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=6",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "6",
+    "build": "cpr-g_C6"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "6",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m1_C6",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=6",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=column",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M1",
+    "mcast": "column",
+    "cols": "6",
+    "width": "1",
+    "build": "cpr-m1_C6"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "6",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m6_C6",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=6",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=span",
+    "SPAN_GROUPS=0-5",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M6",
+    "mcast": "span",
+    "cols": "6",
+    "width": "6",
+    "build": "cpr-m6_C6"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "6",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-g-run-only_C6",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=6",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "6",
+    "kind": "run-only",
+    "build": "cpr-g-run-only_C6"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "6",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte-t-run-only_C6",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=6",
+    "NUM=1",
+    "METHOD=write32",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "6",
+    "kind": "run-only",
+    "build": "cte-t-run-only_C6"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "6",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte_C6",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=6",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "6",
+    "build": "cte_C6"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "6",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-t_C6",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=6",
+    "NUM=1",
+    "METHOD=write32",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "6",
+    "build": "cte-t_C6"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "6",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-run-only_C6",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=6",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "6",
+    "kind": "run-only",
+    "build": "cte-run-only_C6"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "6",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cpr-g_C7",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=7",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "7",
+    "build": "cpr-g_C7"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "7",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m1_C7",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=7",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=column",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M1",
+    "mcast": "column",
+    "cols": "7",
+    "width": "1",
+    "build": "cpr-m1_C7"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "7",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m7_C7",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=7",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=span",
+    "SPAN_GROUPS=0-6",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M7",
+    "mcast": "span",
+    "cols": "7",
+    "width": "7",
+    "build": "cpr-m7_C7"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "7",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-g-run-only_C7",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=7",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "7",
+    "kind": "run-only",
+    "build": "cpr-g-run-only_C7"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "7",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte-t-run-only_C7",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=7",
+    "NUM=1",
+    "METHOD=write32",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "7",
+    "kind": "run-only",
+    "build": "cte-t-run-only_C7"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "7",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte_C7",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=7",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "7",
+    "build": "cte_C7"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "7",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-t_C7",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=7",
+    "NUM=1",
+    "METHOD=write32",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "7",
+    "build": "cte-t_C7"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "7",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-run-only_C7",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=7",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "7",
+    "kind": "run-only",
+    "build": "cte-run-only_C7"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "7",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cpr-g_C8",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=8",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "8",
+    "build": "cpr-g_C8"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "8",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m1_C8",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=8",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=column",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M1",
+    "mcast": "column",
+    "cols": "8",
+    "width": "1",
+    "build": "cpr-m1_C8"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "8",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m2_C8",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=8",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=span",
+    "SPAN_GROUPS=0-1/2-3/4-5/6-7",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M2",
+    "mcast": "span",
+    "cols": "8",
+    "width": "2",
+    "build": "cpr-m2_C8"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "8",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m4_C8",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=8",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=span",
+    "SPAN_GROUPS=0-3/4-7",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M4",
+    "mcast": "span",
+    "cols": "8",
+    "width": "4",
+    "build": "cpr-m4_C8"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "8",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-m8_C8",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=8",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=span",
+    "SPAN_GROUPS=0-7",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-M8",
+    "mcast": "span",
+    "cols": "8",
+    "width": "8",
+    "build": "cpr-m8_C8"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "8",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cpr-g-run-only_C8",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=8",
+    "NUM=1",
+    "METHOD=ctrlpkt",
+    "PARALLEL_SHIMS=1",
+    "MERGE_ENABLE=1",
+    "CTRL_MCAST=off",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CPR-G",
+    "mcast": "off",
+    "cols": "8",
+    "kind": "run-only",
+    "build": "cpr-g-run-only_C8"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_ctrlpkt",
+    "--cols",
+    "8",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte-t-run-only_C8",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=8",
+    "NUM=1",
+    "METHOD=write32",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "8",
+    "kind": "run-only",
+    "build": "cte-t-run-only_C8"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "8",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  },
+  {
+   "label": "cte_C8",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=8",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "8",
+    "build": "cte_C8"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "8",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-t_C8",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=8",
+    "NUM=1",
+    "METHOD=write32",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE-T",
+    "cols": "8",
+    "build": "cte-t_C8"
+   },
+   "args": [
+    "1",
+    "--tag",
+    "_write32",
+    "--cols",
+    "8",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000"
+   ]
+  },
+  {
+   "label": "cte-run-only_C8",
+   "design": "17-whole-array-matmul",
+   "make": [
+    "COLS=8",
+    "NUM=2",
+    "METHOD=fused_bw",
+    "DATA=1",
+    "DATA_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30",
+    "MM_M=128",
+    "MM_K=128"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "8",
+    "kind": "run-only",
+    "build": "cte-run-only_C8"
+   },
+   "args": [
+    "2",
+    "--tag",
+    "_fbw",
+    "--cols",
+    "8",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--data-entry",
+    "1"
+   ]
+  }
+ ],
+ "git": {
+  "repo": {
+   "commit": "399f4b7200e65b0e2be2a3c581b4fbdfb5728f14",
+   "dirty": false
+  },
+  "mlir-aie": {
+   "commit": "23921616a946258376739d0c91c21aa0ff1d941c",
+   "dirty": false
+  },
+  "IRON": {
+   "commit": "6791b098bbbce9f5003977cc1ddfe841aa74d68f",
+   "dirty": false
+  }
+ },
+ "host_sha256": {
+  "17-whole-array-matmul": "9adc509c22967a9d3b2f955793a61b706277732355cb46fc886323e7b96ff286"
+ },
+ "uname": "7.0.0-34-generic",
+ "cpus": "5",
+ "cpu_policy": {
+  "scaling_governor": {
+   "performance": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  },
+  "energy_performance_preference": {
+   "performance": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  },
+  "scaling_driver": {
+   "amd-pstate-epp": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  },
+  "scaling_min_freq": {
+   "2000000": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  },
+  "scaling_max_freq": {
+   "5187500": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  }
+ },
+ "status": "done",
+ "power_mode": "performance",
+ "validate_pre": true,
+ "finished": "2026-10-08T13:02:31.449507+00:00",
+ "validate_post": true
+}

@@ -1,0 +1,6 @@
+cte llama METHOD=none PROMPT_LEN=1024 NUM_TOKENS=40 WARMUP=1 path=CTE build=cte
+rte llama METHOD=loadpdi PROMPT_LEN=1024 NUM_TOKENS=40 WARMUP=1 path=RTE build=rte
+cte-t llama METHOD=write32 PROMPT_LEN=1024 NUM_TOKENS=40 WARMUP=1 path=CTE-T build=cte-t
+cpr-g llama METHOD=ctrlpkt_parallel PROMPT_LEN=1024 NUM_TOKENS=40 WARMUP=1 path=CPR-G mcast=off env=IRON_CTRLPKT_INIT_ONCE=1,AIECC_EXTRA_FLAGS=--ctrlpkt-merge-enable build=cpr-g
+cpr-m1 llama METHOD=ctrlpkt_parallel_column PROMPT_LEN=1024 NUM_TOKENS=40 WARMUP=1 path=CPR-M1 mcast=column env=IRON_CTRLPKT_INIT_ONCE=1,AIECC_EXTRA_FLAGS=--ctrlpkt-merge-enable build=cpr-m1
+cpr-m8 llama METHOD=ctrlpkt_parallel_span PROMPT_LEN=1024 NUM_TOKENS=40 WARMUP=1 path=CPR-M8 mcast=span env=IRON_CTRLPKT_INIT_ONCE=1,AIECC_EXTRA_FLAGS=--ctrlpkt-merge-enable build=cpr-m8

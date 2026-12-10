@@ -1,0 +1,13 @@
+kind,name,model_us
+level,cte,199184.5357083204
+level,rte,312874.08196998213
+level,cte-t,190753.79636699008
+level,cpr-g,180257.07512028582
+level,cpr-m1,180165.60610688644
+level,cpr-m8,180772.79888073172
+difference,saving_rte,-113689.54626166172
+difference,saving_cte-t,8430.739341330336
+difference,saving_cpr-g,18927.46058803459
+difference,saving_cpr-m1,19018.929601433978
+difference,saving_cpr-m8,18411.7368275887
+difference,teardown-saving_cte-t,8430.739341330336

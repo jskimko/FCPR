@@ -1,0 +1,9 @@
+R_cte = cte - cte-split:data
+ratio share_cte R_cte cte
+R_cpr-m1 = cpr-m1 - cpr-m1-split:data
+ratio share_cpr-m1 R_cpr-m1 cpr-m1
+ratio speedup-R_cte_cpr-m1 R_cte R_cpr-m1
+ratio speedup-cfgclr_cte_cpr-m1 cte-split:cfgclr cpr-m1-split:cfgclr
+data_cte_minus_cpr-m1 cte-split:data cpr-m1-split:data
+split_token_cte cte-split cte
+split_token_cpr-m1 cpr-m1-split cpr-m1

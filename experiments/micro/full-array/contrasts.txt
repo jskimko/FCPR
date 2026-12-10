@@ -1,0 +1,24 @@
+R_rte rte cte-run-only
+R_cte cte cte-run-only
+R_cte-t cte-t cte-run-only
+R_cpr cpr cte-run-only
+R_cpr-g cpr-g cpr-m1-run-only
+R_cpr-m1 cpr-m1 cpr-m1-run-only
+R_cpr-m8 cpr-m8 cpr-m1-run-only
+ratio speedup_cte_cpr-g cte cpr-g
+ratio speedup-R_cte_cpr-g R_cte R_cpr-g
+ratio speedup_rte_cpr-g rte cpr-g
+ratio speedup-R_rte_cpr-g R_rte R_cpr-g
+runcheck_cpr-g cpr-g-run-only cte-run-only
+ratio speedup_cte_cpr-m1 cte cpr-m1
+ratio speedup-R_cte_cpr-m1 R_cte R_cpr-m1
+ratio speedup_rte_cpr-m1 rte cpr-m1
+ratio speedup-R_rte_cpr-m1 R_rte R_cpr-m1
+runcheck_cpr-m1 cpr-m1-run-only cte-run-only
+ratio speedup_cte_cpr-m8 cte cpr-m8
+ratio speedup-R_cte_cpr-m8 R_cte R_cpr-m8
+ratio speedup_rte_cpr-m8 rte cpr-m8
+ratio speedup-R_rte_cpr-m8 R_rte R_cpr-m8
+runcheck_cpr-m8 cpr-m8-run-only cte-run-only
+teardown-saving_cte-t cte cte-t
+ratio speedup_cte_cte-t cte cte-t

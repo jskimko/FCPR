@@ -1,0 +1,297 @@
+{
+ "experiment": "microbench/skip",
+ "run_id": "20261008T121036Z-s1",
+ "session": "s1",
+ "started": "2026-10-08T12:10:36.331746+00:00",
+ "conf": {
+  "pmode": "performance",
+  "pregap_us": "0",
+  "validate": "1",
+  "cpus": "",
+  "irq_cpu": null,
+  "reps": "20",
+  "seed": "6206"
+ },
+ "arms_filter": null,
+ "arms": [
+  {
+   "label": "skip_R0",
+   "design": "18-reconfig-scaling",
+   "make": [
+    "COLS=8",
+    "PARTITION=8",
+    "ROWS=4",
+    "NUM=8",
+    "PAD=0",
+    "METHOD=fused_bw",
+    "RESET_ONLY=1",
+    "RL_FIXED_PARITY=1",
+    "WARMUP=20",
+    "ITERS=30"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "8",
+    "repeat": "0",
+    "build": "skip_R0"
+   },
+   "args": [
+    "8",
+    "--cols",
+    "8",
+    "--n",
+    "16",
+    "--two-inputs",
+    "0",
+    "--pad",
+    "0",
+    "--tag",
+    "_fbw_n16_rst",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--model",
+    "union",
+    "--cap",
+    "32",
+    "--no-output-check",
+    "1"
+   ]
+  },
+  {
+   "label": "skip_R2",
+   "design": "18-reconfig-scaling",
+   "make": [
+    "COLS=8",
+    "PARTITION=8",
+    "ROWS=4",
+    "NUM=8",
+    "PAD=0",
+    "METHOD=fused_bw",
+    "RESET_ONLY=1",
+    "RL_FIXED_PARITY=1",
+    "RL_REPEAT=2",
+    "WARMUP=20",
+    "ITERS=30"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "8",
+    "repeat": "2",
+    "build": "skip_R2"
+   },
+   "args": [
+    "8",
+    "--cols",
+    "8",
+    "--n",
+    "16",
+    "--two-inputs",
+    "0",
+    "--pad",
+    "0",
+    "--tag",
+    "_fbw_n16_rst",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--model",
+    "union",
+    "--cap",
+    "32",
+    "--no-output-check",
+    "1"
+   ]
+  },
+  {
+   "label": "skip_R8",
+   "design": "18-reconfig-scaling",
+   "make": [
+    "COLS=8",
+    "PARTITION=8",
+    "ROWS=4",
+    "NUM=8",
+    "PAD=0",
+    "METHOD=fused_bw",
+    "RESET_ONLY=1",
+    "RL_FIXED_PARITY=1",
+    "RL_REPEAT=8",
+    "WARMUP=20",
+    "ITERS=30"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "8",
+    "repeat": "8",
+    "build": "skip_R8"
+   },
+   "args": [
+    "8",
+    "--cols",
+    "8",
+    "--n",
+    "16",
+    "--two-inputs",
+    "0",
+    "--pad",
+    "0",
+    "--tag",
+    "_fbw_n16_rst",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--model",
+    "union",
+    "--cap",
+    "32",
+    "--no-output-check",
+    "1"
+   ]
+  },
+  {
+   "label": "skip_R32",
+   "design": "18-reconfig-scaling",
+   "make": [
+    "COLS=8",
+    "PARTITION=8",
+    "ROWS=4",
+    "NUM=8",
+    "PAD=0",
+    "METHOD=fused_bw",
+    "RESET_ONLY=1",
+    "RL_FIXED_PARITY=1",
+    "RL_REPEAT=32",
+    "WARMUP=20",
+    "ITERS=30"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "8",
+    "repeat": "32",
+    "build": "skip_R32"
+   },
+   "args": [
+    "8",
+    "--cols",
+    "8",
+    "--n",
+    "16",
+    "--two-inputs",
+    "0",
+    "--pad",
+    "0",
+    "--tag",
+    "_fbw_n16_rst",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--model",
+    "union",
+    "--cap",
+    "32",
+    "--no-output-check",
+    "1"
+   ]
+  },
+  {
+   "label": "skip_nop",
+   "design": "18-reconfig-scaling",
+   "make": [
+    "COLS=8",
+    "PARTITION=8",
+    "ROWS=4",
+    "NUM=8",
+    "PAD=0",
+    "METHOD=fused_bw",
+    "DATA=1",
+    "EMPTY_ENTRY=1",
+    "WARMUP=20",
+    "ITERS=30"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "8",
+    "kind": "nop",
+    "build": "nop_w8"
+   },
+   "args": [
+    "8",
+    "--cols",
+    "8",
+    "--n",
+    "16",
+    "--two-inputs",
+    "0",
+    "--pad",
+    "0",
+    "--tag",
+    "_fbw_n16_data",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--model",
+    "union",
+    "--cap",
+    "32",
+    "--empty-entry",
+    "1"
+   ]
+  }
+ ],
+ "git": {
+  "repo": {
+   "commit": "faf22572a955e78478eb849965f66dccbc66a9d8",
+   "dirty": false
+  },
+  "mlir-aie": {
+   "commit": "23921616a946258376739d0c91c21aa0ff1d941c",
+   "dirty": false
+  },
+  "IRON": {
+   "commit": "6791b098bbbce9f5003977cc1ddfe841aa74d68f",
+   "dirty": false
+  }
+ },
+ "host_sha256": {
+  "18-reconfig-scaling": "1ac38bebbacca984b3eeb7c264c938580787e99321fc4d7c72813b3e5987fe04"
+ },
+ "uname": "7.0.0-34-generic",
+ "cpus": null,
+ "cpu_policy": {
+  "scaling_governor": {
+   "performance": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  },
+  "energy_performance_preference": {
+   "performance": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  },
+  "scaling_driver": {
+   "amd-pstate-epp": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  },
+  "scaling_min_freq": {
+   "2000000": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  },
+  "scaling_max_freq": {
+   "5187500": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  }
+ },
+ "status": "done",
+ "power_mode": "performance",
+ "validate_pre": true,
+ "finished": "2026-10-08T12:10:46.027394+00:00",
+ "validate_post": true
+}

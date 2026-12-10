@@ -1,0 +1,296 @@
+{
+ "experiment": "microbench/overlay-load",
+ "run_id": "20261008T120757Z-s1",
+ "session": "s1",
+ "started": "2026-10-08T12:07:57.610923+00:00",
+ "conf": {
+  "pmode": "performance",
+  "pregap_us": "0",
+  "validate": "1",
+  "cpus": "5",
+  "irq_cpu": "5",
+  "reps": "20",
+  "seed": "6211",
+  "governor": "performance"
+ },
+ "arms_filter": null,
+ "arms": [
+  {
+   "label": "ovl_w1",
+   "design": "18-reconfig-scaling",
+   "make": [
+    "COLS=1",
+    "PARTITION=1",
+    "ROWS=4",
+    "NUM=8",
+    "PAD=0",
+    "METHOD=fused_cp",
+    "WARMUP=20",
+    "ITERS=30"
+   ],
+   "attrs": {
+    "path": "CPR",
+    "cols": "1",
+    "kbuild": "o/e",
+    "kelf": "1",
+    "variants": "o+e",
+    "build": "ovl_w1"
+   },
+   "args": [
+    "8",
+    "--cols",
+    "1",
+    "--n",
+    "16",
+    "--two-inputs",
+    "0",
+    "--pad",
+    "0",
+    "--tag",
+    "_fcp_n16",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--model",
+    "union",
+    "--cap",
+    "32"
+   ],
+   "kbuild": {
+    "kinds": [
+     "o",
+     "e"
+    ],
+    "num": 8,
+    "elf": "overlay_8_fcp_n16_kc.elf",
+    "control_packets": true,
+    "aiecc": "submodules/mlir-aie/install/bin/aiecc",
+    "aiecc_sha256": "eeefd78bcda117f69f1b3b7cef71dcc6546da25a603e1834237452b0025e46d7",
+    "mlir_aie_commit": "23921616a946258376739d0c91c21aa0ff1d941c",
+    "gate": "PASS",
+    "gate_failures": []
+   }
+  },
+  {
+   "label": "ebase_w1",
+   "design": "18-reconfig-scaling",
+   "make": [
+    "COLS=1",
+    "PARTITION=1",
+    "ROWS=4",
+    "NUM=8",
+    "PAD=0",
+    "METHOD=fused_bw",
+    "WARMUP=20",
+    "ITERS=30"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "1",
+    "kbuild": "o/e",
+    "kelf": "1",
+    "variants": "o+e",
+    "build": "ebase_w1"
+   },
+   "args": [
+    "8",
+    "--cols",
+    "1",
+    "--n",
+    "16",
+    "--two-inputs",
+    "0",
+    "--pad",
+    "0",
+    "--tag",
+    "_fbw_n16",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--model",
+    "union",
+    "--cap",
+    "32"
+   ],
+   "kbuild": {
+    "kinds": [
+     "o",
+     "e"
+    ],
+    "num": 8,
+    "elf": "overlay_8_fbw_n16_kc.elf",
+    "control_packets": false,
+    "aiecc": "submodules/mlir-aie/install/bin/aiecc",
+    "aiecc_sha256": "eeefd78bcda117f69f1b3b7cef71dcc6546da25a603e1834237452b0025e46d7",
+    "mlir_aie_commit": "23921616a946258376739d0c91c21aa0ff1d941c",
+    "gate": "PASS",
+    "gate_failures": []
+   }
+  },
+  {
+   "label": "ovl_w8",
+   "design": "18-reconfig-scaling",
+   "make": [
+    "COLS=8",
+    "PARTITION=8",
+    "ROWS=4",
+    "NUM=8",
+    "PAD=0",
+    "METHOD=fused_cp",
+    "WARMUP=20",
+    "ITERS=30"
+   ],
+   "attrs": {
+    "path": "CPR",
+    "cols": "8",
+    "kbuild": "o/e",
+    "kelf": "1",
+    "variants": "o+e",
+    "build": "ovl_w8"
+   },
+   "args": [
+    "8",
+    "--cols",
+    "8",
+    "--n",
+    "16",
+    "--two-inputs",
+    "0",
+    "--pad",
+    "0",
+    "--tag",
+    "_fcp_n16",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--model",
+    "union",
+    "--cap",
+    "32"
+   ],
+   "kbuild": {
+    "kinds": [
+     "o",
+     "e"
+    ],
+    "num": 8,
+    "elf": "overlay_8_fcp_n16_kc.elf",
+    "control_packets": true,
+    "aiecc": "submodules/mlir-aie/install/bin/aiecc",
+    "aiecc_sha256": "eeefd78bcda117f69f1b3b7cef71dcc6546da25a603e1834237452b0025e46d7",
+    "mlir_aie_commit": "23921616a946258376739d0c91c21aa0ff1d941c",
+    "gate": "PASS",
+    "gate_failures": []
+   }
+  },
+  {
+   "label": "ebase_w8",
+   "design": "18-reconfig-scaling",
+   "make": [
+    "COLS=8",
+    "PARTITION=8",
+    "ROWS=4",
+    "NUM=8",
+    "PAD=0",
+    "METHOD=fused_bw",
+    "WARMUP=20",
+    "ITERS=30"
+   ],
+   "attrs": {
+    "path": "CTE",
+    "cols": "8",
+    "kbuild": "o/e",
+    "kelf": "1",
+    "variants": "o+e",
+    "build": "ebase_w8"
+   },
+   "args": [
+    "8",
+    "--cols",
+    "8",
+    "--n",
+    "16",
+    "--two-inputs",
+    "0",
+    "--pad",
+    "0",
+    "--tag",
+    "_fbw_n16",
+    "--warmup",
+    "20",
+    "--iters",
+    "30",
+    "--timeout",
+    "60000",
+    "--model",
+    "union",
+    "--cap",
+    "32"
+   ],
+   "kbuild": {
+    "kinds": [
+     "o",
+     "e"
+    ],
+    "num": 8,
+    "elf": "overlay_8_fbw_n16_kc.elf",
+    "control_packets": false,
+    "aiecc": "submodules/mlir-aie/install/bin/aiecc",
+    "aiecc_sha256": "eeefd78bcda117f69f1b3b7cef71dcc6546da25a603e1834237452b0025e46d7",
+    "mlir_aie_commit": "23921616a946258376739d0c91c21aa0ff1d941c",
+    "gate": "PASS",
+    "gate_failures": []
+   }
+  }
+ ],
+ "git": {
+  "repo": {
+   "commit": "1a1e9d23ed87dddef28fe75627237d30158fd714",
+   "dirty": false
+  },
+  "mlir-aie": {
+   "commit": "23921616a946258376739d0c91c21aa0ff1d941c",
+   "dirty": false
+  },
+  "IRON": {
+   "commit": "6791b098bbbce9f5003977cc1ddfe841aa74d68f",
+   "dirty": false
+  }
+ },
+ "host_sha256": {
+  "18-reconfig-scaling": "1ac38bebbacca984b3eeb7c264c938580787e99321fc4d7c72813b3e5987fe04"
+ },
+ "uname": "7.0.0-34-generic",
+ "cpus": "5",
+ "cpu_policy": {
+  "scaling_governor": {
+   "performance": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  },
+  "energy_performance_preference": {
+   "performance": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  },
+  "scaling_driver": {
+   "amd-pstate-epp": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  },
+  "scaling_min_freq": {
+   "2000000": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  },
+  "scaling_max_freq": {
+   "5187500": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31"
+  }
+ },
+ "status": "done",
+ "power_mode": "performance",
+ "validate_pre": true,
+ "finished": "2026-10-08T12:08:08.468286+00:00",
+ "validate_post": true
+}

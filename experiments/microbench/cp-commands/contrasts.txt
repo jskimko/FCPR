@@ -1,0 +1,19 @@
+slope k_write 0=m5_base 64=m5_write_64 128=m5_write_128 256=m5_write_256
+slope k_mask 0=m5_base 64=m5_mask_64 128=m5_mask_128 256=m5_mask_256
+slope k_maskshim 0=m5_base 64=m5_maskshim_64 128=m5_maskshim_128 256=m5_maskshim_256
+slope k_bd 0=m5_base 16=m5_bd_16 64=m5_bd_64 128=m5_bd_128
+slope k_bdpatch 0=m5_base 16=m5_bdpatch_16 64=m5_bdpatch_64 128=m5_bdpatch_128
+slope k_bw4 0=m5_base 16=m5_bw4_16 64=m5_bw4_64 128=m5_bw4_128
+slope k_bw16_words 4=m5_bw4_16 25=m5_bw25_16 50=m5_bw50_16 100=m5_bw100_16
+slope k_ta_c1_L4 0=ta_c1_P1024_base 16=ta_c1_L4_N16 64=ta_c1_L4_N64
+slope k_ta_c1_L16 0=ta_c1_P1024_base 16=ta_c1_L16_N16 64=ta_c1_L16_N64
+slope k_ta_c1_L64 0=ta_c1_P1024_base 16=ta_c1_L64_N16 64=ta_c1_L64_N64
+slope k_ta_c1_L256 0=ta_c1_P1024_base 16=ta_c1_L256_N16 64=ta_c1_L256_N64
+slope k_ta_c1_L1024 0=ta_c1_P1024_base 16=ta_c1_L1024_N16 64=ta_c1_L1024_N64
+slope k_ta_c1_L16048 0=ta_c1_P16048_base 4=ta_c1_L16048_N4 16=ta_c1_L16048_N16
+slope k_ta_c8_L4 0=ta_c8_P1024_base 16=ta_c8_L4_N16 64=ta_c8_L4_N64
+slope k_ta_c8_L16 0=ta_c8_P1024_base 16=ta_c8_L16_N16 64=ta_c8_L16_N64
+slope k_ta_c8_L64 0=ta_c8_P1024_base 16=ta_c8_L64_N16 64=ta_c8_L64_N64
+slope k_ta_c8_L256 0=ta_c8_P1024_base 16=ta_c8_L256_N16 64=ta_c8_L256_N64
+slope k_ta_c8_L1024 0=ta_c8_P1024_base 16=ta_c8_L1024_N16 64=ta_c8_L1024_N64
+slope k_ta_c8_L16048 0=ta_c8_P16048_base 4=ta_c8_L16048_N4 16=ta_c8_L16048_N16

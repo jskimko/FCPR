@@ -1,0 +1,88 @@
+tc_w1_base 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=0 METHOD=loadpdi WARMUP=20 ITERS=30 path=RTE cols=1 words=0 records=0 build=tc_w1_base
+tc_w1_W2048_K1 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=1 words=2048 records=1 build=tc_w1_W2048_K1
+tc_w1_W8192_K1 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=8192 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=1 words=8192 records=1 build=tc_w1_W8192_K1
+tc_w1_W16048_K1 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=16048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=1 words=16048 records=1 build=tc_w1_W16048_K1
+tc_w1_W2048_K4 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=4 WARMUP=20 ITERS=30 path=RTE cols=1 words=2048 records=4 build=tc_w1_W2048_K4
+tc_w1_W2048_K16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=16 WARMUP=20 ITERS=30 path=RTE cols=1 words=2048 records=16 build=tc_w1_W2048_K16
+rl_w1_R0 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 WARMUP=20 ITERS=30 path=CTE cols=1 repeat=0 build=rst_w1
+rl_w1_R2 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=2 WARMUP=20 ITERS=30 path=CTE cols=1 repeat=2 build=rl_w1_R2
+rl_w1_R8 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=8 WARMUP=20 ITERS=30 path=CTE cols=1 repeat=8 build=rl_w1_R8
+rl_w1_R32 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=32 WARMUP=20 ITERS=30 path=CTE cols=1 repeat=32 build=rl_w1_R32
+nop_w1 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw DATA=1 EMPTY_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=1 kind=nop build=nop_w1
+tc_w2_base 18-reconfig-scaling COLS=2 PARTITION=2 ROWS=4 NUM=8 PAD=0 METHOD=loadpdi WARMUP=20 ITERS=30 path=RTE cols=2 words=0 records=0 build=tc_w2_base
+tc_w2_W2048_K1 18-reconfig-scaling COLS=2 PARTITION=2 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=2 words=2048 records=1 build=tc_w2_W2048_K1
+tc_w2_W8192_K1 18-reconfig-scaling COLS=2 PARTITION=2 ROWS=4 NUM=8 PAD=8192 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=2 words=8192 records=1 build=tc_w2_W8192_K1
+tc_w2_W16048_K1 18-reconfig-scaling COLS=2 PARTITION=2 ROWS=4 NUM=8 PAD=16048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=2 words=16048 records=1 build=tc_w2_W16048_K1
+tc_w2_W2048_K4 18-reconfig-scaling COLS=2 PARTITION=2 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=4 WARMUP=20 ITERS=30 path=RTE cols=2 words=2048 records=4 build=tc_w2_W2048_K4
+tc_w2_W2048_K16 18-reconfig-scaling COLS=2 PARTITION=2 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=16 WARMUP=20 ITERS=30 path=RTE cols=2 words=2048 records=16 build=tc_w2_W2048_K16
+rl_w2_R0 18-reconfig-scaling COLS=2 PARTITION=2 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 WARMUP=20 ITERS=30 path=CTE cols=2 repeat=0 build=rst_w2
+rl_w2_R2 18-reconfig-scaling COLS=2 PARTITION=2 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=2 WARMUP=20 ITERS=30 path=CTE cols=2 repeat=2 build=rl_w2_R2
+rl_w2_R8 18-reconfig-scaling COLS=2 PARTITION=2 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=8 WARMUP=20 ITERS=30 path=CTE cols=2 repeat=8 build=rl_w2_R8
+rl_w2_R32 18-reconfig-scaling COLS=2 PARTITION=2 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=32 WARMUP=20 ITERS=30 path=CTE cols=2 repeat=32 build=rl_w2_R32
+nop_w2 18-reconfig-scaling COLS=2 PARTITION=2 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw DATA=1 EMPTY_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=2 kind=nop build=nop_w2
+tc_w3_base 18-reconfig-scaling COLS=3 PARTITION=3 ROWS=4 NUM=8 PAD=0 METHOD=loadpdi WARMUP=20 ITERS=30 path=RTE cols=3 words=0 records=0 build=tc_w3_base
+tc_w3_W2048_K1 18-reconfig-scaling COLS=3 PARTITION=3 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=3 words=2048 records=1 build=tc_w3_W2048_K1
+tc_w3_W8192_K1 18-reconfig-scaling COLS=3 PARTITION=3 ROWS=4 NUM=8 PAD=8192 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=3 words=8192 records=1 build=tc_w3_W8192_K1
+tc_w3_W16048_K1 18-reconfig-scaling COLS=3 PARTITION=3 ROWS=4 NUM=8 PAD=16048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=3 words=16048 records=1 build=tc_w3_W16048_K1
+tc_w3_W2048_K4 18-reconfig-scaling COLS=3 PARTITION=3 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=4 WARMUP=20 ITERS=30 path=RTE cols=3 words=2048 records=4 build=tc_w3_W2048_K4
+tc_w3_W2048_K16 18-reconfig-scaling COLS=3 PARTITION=3 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=16 WARMUP=20 ITERS=30 path=RTE cols=3 words=2048 records=16 build=tc_w3_W2048_K16
+rl_w3_R0 18-reconfig-scaling COLS=3 PARTITION=3 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 WARMUP=20 ITERS=30 path=CTE cols=3 repeat=0 build=rst_w3
+rl_w3_R2 18-reconfig-scaling COLS=3 PARTITION=3 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=2 WARMUP=20 ITERS=30 path=CTE cols=3 repeat=2 build=rl_w3_R2
+rl_w3_R8 18-reconfig-scaling COLS=3 PARTITION=3 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=8 WARMUP=20 ITERS=30 path=CTE cols=3 repeat=8 build=rl_w3_R8
+rl_w3_R32 18-reconfig-scaling COLS=3 PARTITION=3 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=32 WARMUP=20 ITERS=30 path=CTE cols=3 repeat=32 build=rl_w3_R32
+nop_w3 18-reconfig-scaling COLS=3 PARTITION=3 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw DATA=1 EMPTY_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=3 kind=nop build=nop_w3
+tc_w4_base 18-reconfig-scaling COLS=4 PARTITION=4 ROWS=4 NUM=8 PAD=0 METHOD=loadpdi WARMUP=20 ITERS=30 path=RTE cols=4 words=0 records=0 build=tc_w4_base
+tc_w4_W2048_K1 18-reconfig-scaling COLS=4 PARTITION=4 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=4 words=2048 records=1 build=tc_w4_W2048_K1
+tc_w4_W8192_K1 18-reconfig-scaling COLS=4 PARTITION=4 ROWS=4 NUM=8 PAD=8192 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=4 words=8192 records=1 build=tc_w4_W8192_K1
+tc_w4_W16048_K1 18-reconfig-scaling COLS=4 PARTITION=4 ROWS=4 NUM=8 PAD=16048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=4 words=16048 records=1 build=tc_w4_W16048_K1
+tc_w4_W2048_K4 18-reconfig-scaling COLS=4 PARTITION=4 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=4 WARMUP=20 ITERS=30 path=RTE cols=4 words=2048 records=4 build=tc_w4_W2048_K4
+tc_w4_W2048_K16 18-reconfig-scaling COLS=4 PARTITION=4 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=16 WARMUP=20 ITERS=30 path=RTE cols=4 words=2048 records=16 build=tc_w4_W2048_K16
+rl_w4_R0 18-reconfig-scaling COLS=4 PARTITION=4 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 WARMUP=20 ITERS=30 path=CTE cols=4 repeat=0 build=rst_w4
+rl_w4_R2 18-reconfig-scaling COLS=4 PARTITION=4 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=2 WARMUP=20 ITERS=30 path=CTE cols=4 repeat=2 build=rl_w4_R2
+rl_w4_R8 18-reconfig-scaling COLS=4 PARTITION=4 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=8 WARMUP=20 ITERS=30 path=CTE cols=4 repeat=8 build=rl_w4_R8
+rl_w4_R32 18-reconfig-scaling COLS=4 PARTITION=4 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=32 WARMUP=20 ITERS=30 path=CTE cols=4 repeat=32 build=rl_w4_R32
+nop_w4 18-reconfig-scaling COLS=4 PARTITION=4 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw DATA=1 EMPTY_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=4 kind=nop build=nop_w4
+tc_w5_base 18-reconfig-scaling COLS=5 PARTITION=5 ROWS=4 NUM=8 PAD=0 METHOD=loadpdi WARMUP=20 ITERS=30 path=RTE cols=5 words=0 records=0 build=tc_w5_base
+tc_w5_W2048_K1 18-reconfig-scaling COLS=5 PARTITION=5 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=5 words=2048 records=1 build=tc_w5_W2048_K1
+tc_w5_W8192_K1 18-reconfig-scaling COLS=5 PARTITION=5 ROWS=4 NUM=8 PAD=8192 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=5 words=8192 records=1 build=tc_w5_W8192_K1
+tc_w5_W16048_K1 18-reconfig-scaling COLS=5 PARTITION=5 ROWS=4 NUM=8 PAD=16048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=5 words=16048 records=1 build=tc_w5_W16048_K1
+tc_w5_W2048_K4 18-reconfig-scaling COLS=5 PARTITION=5 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=4 WARMUP=20 ITERS=30 path=RTE cols=5 words=2048 records=4 build=tc_w5_W2048_K4
+tc_w5_W2048_K16 18-reconfig-scaling COLS=5 PARTITION=5 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=16 WARMUP=20 ITERS=30 path=RTE cols=5 words=2048 records=16 build=tc_w5_W2048_K16
+rl_w5_R0 18-reconfig-scaling COLS=5 PARTITION=5 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 WARMUP=20 ITERS=30 path=CTE cols=5 repeat=0 build=rst_w5
+rl_w5_R2 18-reconfig-scaling COLS=5 PARTITION=5 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=2 WARMUP=20 ITERS=30 path=CTE cols=5 repeat=2 build=rl_w5_R2
+rl_w5_R8 18-reconfig-scaling COLS=5 PARTITION=5 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=8 WARMUP=20 ITERS=30 path=CTE cols=5 repeat=8 build=rl_w5_R8
+rl_w5_R32 18-reconfig-scaling COLS=5 PARTITION=5 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=32 WARMUP=20 ITERS=30 path=CTE cols=5 repeat=32 build=rl_w5_R32
+nop_w5 18-reconfig-scaling COLS=5 PARTITION=5 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw DATA=1 EMPTY_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=5 kind=nop build=nop_w5
+tc_w6_base 18-reconfig-scaling COLS=6 PARTITION=6 ROWS=4 NUM=8 PAD=0 METHOD=loadpdi WARMUP=20 ITERS=30 path=RTE cols=6 words=0 records=0 build=tc_w6_base
+tc_w6_W2048_K1 18-reconfig-scaling COLS=6 PARTITION=6 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=6 words=2048 records=1 build=tc_w6_W2048_K1
+tc_w6_W8192_K1 18-reconfig-scaling COLS=6 PARTITION=6 ROWS=4 NUM=8 PAD=8192 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=6 words=8192 records=1 build=tc_w6_W8192_K1
+tc_w6_W16048_K1 18-reconfig-scaling COLS=6 PARTITION=6 ROWS=4 NUM=8 PAD=16048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=6 words=16048 records=1 build=tc_w6_W16048_K1
+tc_w6_W2048_K4 18-reconfig-scaling COLS=6 PARTITION=6 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=4 WARMUP=20 ITERS=30 path=RTE cols=6 words=2048 records=4 build=tc_w6_W2048_K4
+tc_w6_W2048_K16 18-reconfig-scaling COLS=6 PARTITION=6 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=16 WARMUP=20 ITERS=30 path=RTE cols=6 words=2048 records=16 build=tc_w6_W2048_K16
+rl_w6_R0 18-reconfig-scaling COLS=6 PARTITION=6 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 WARMUP=20 ITERS=30 path=CTE cols=6 repeat=0 build=rst_w6
+rl_w6_R2 18-reconfig-scaling COLS=6 PARTITION=6 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=2 WARMUP=20 ITERS=30 path=CTE cols=6 repeat=2 build=rl_w6_R2
+rl_w6_R8 18-reconfig-scaling COLS=6 PARTITION=6 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=8 WARMUP=20 ITERS=30 path=CTE cols=6 repeat=8 build=rl_w6_R8
+rl_w6_R32 18-reconfig-scaling COLS=6 PARTITION=6 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=32 WARMUP=20 ITERS=30 path=CTE cols=6 repeat=32 build=rl_w6_R32
+nop_w6 18-reconfig-scaling COLS=6 PARTITION=6 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw DATA=1 EMPTY_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=6 kind=nop build=nop_w6
+tc_w7_base 18-reconfig-scaling COLS=7 PARTITION=7 ROWS=4 NUM=8 PAD=0 METHOD=loadpdi WARMUP=20 ITERS=30 path=RTE cols=7 words=0 records=0 build=tc_w7_base
+tc_w7_W2048_K1 18-reconfig-scaling COLS=7 PARTITION=7 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=7 words=2048 records=1 build=tc_w7_W2048_K1
+tc_w7_W8192_K1 18-reconfig-scaling COLS=7 PARTITION=7 ROWS=4 NUM=8 PAD=8192 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=7 words=8192 records=1 build=tc_w7_W8192_K1
+tc_w7_W16048_K1 18-reconfig-scaling COLS=7 PARTITION=7 ROWS=4 NUM=8 PAD=16048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=7 words=16048 records=1 build=tc_w7_W16048_K1
+tc_w7_W2048_K4 18-reconfig-scaling COLS=7 PARTITION=7 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=4 WARMUP=20 ITERS=30 path=RTE cols=7 words=2048 records=4 build=tc_w7_W2048_K4
+tc_w7_W2048_K16 18-reconfig-scaling COLS=7 PARTITION=7 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=16 WARMUP=20 ITERS=30 path=RTE cols=7 words=2048 records=16 build=tc_w7_W2048_K16
+rl_w7_R0 18-reconfig-scaling COLS=7 PARTITION=7 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 WARMUP=20 ITERS=30 path=CTE cols=7 repeat=0 build=rst_w7
+rl_w7_R2 18-reconfig-scaling COLS=7 PARTITION=7 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=2 WARMUP=20 ITERS=30 path=CTE cols=7 repeat=2 build=rl_w7_R2
+rl_w7_R8 18-reconfig-scaling COLS=7 PARTITION=7 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=8 WARMUP=20 ITERS=30 path=CTE cols=7 repeat=8 build=rl_w7_R8
+rl_w7_R32 18-reconfig-scaling COLS=7 PARTITION=7 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=32 WARMUP=20 ITERS=30 path=CTE cols=7 repeat=32 build=rl_w7_R32
+nop_w7 18-reconfig-scaling COLS=7 PARTITION=7 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw DATA=1 EMPTY_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=7 kind=nop build=nop_w7
+tc_w8_base 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=loadpdi WARMUP=20 ITERS=30 path=RTE cols=8 words=0 records=0 build=tc_w8_base
+tc_w8_W2048_K1 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=8 words=2048 records=1 build=tc_w8_W2048_K1
+tc_w8_W8192_K1 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=8192 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=8 words=8192 records=1 build=tc_w8_W8192_K1
+tc_w8_W16048_K1 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=16048 METHOD=loadpdi PAD_SPLIT=1 WARMUP=20 ITERS=30 path=RTE cols=8 words=16048 records=1 build=tc_w8_W16048_K1
+tc_w8_W2048_K4 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=4 WARMUP=20 ITERS=30 path=RTE cols=8 words=2048 records=4 build=tc_w8_W2048_K4
+tc_w8_W2048_K16 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=2048 METHOD=loadpdi PAD_SPLIT=16 WARMUP=20 ITERS=30 path=RTE cols=8 words=2048 records=16 build=tc_w8_W2048_K16
+rl_w8_R0 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 WARMUP=20 ITERS=30 path=CTE cols=8 repeat=0 build=rst_w8
+rl_w8_R2 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=2 WARMUP=20 ITERS=30 path=CTE cols=8 repeat=2 build=rl_w8_R2
+rl_w8_R8 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=8 WARMUP=20 ITERS=30 path=CTE cols=8 repeat=8 build=rl_w8_R8
+rl_w8_R32 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_REPEAT=32 WARMUP=20 ITERS=30 path=CTE cols=8 repeat=32 build=rl_w8_R32
+nop_w8 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw DATA=1 EMPTY_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=8 kind=nop build=nop_w8

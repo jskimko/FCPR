@@ -1,0 +1,313 @@
+setup | run-only resolution, Micro | 0.018279761520280977 | tau
+setup | run-only resolution, MatMul | 0.008987737485534698 | tau
+setup | our build's run-only dispatch measurably slower than the CP path's | on no design |
+setup | tau | 6165.888507265524 | kappa_R
+setup | compile time, ours / CTE, Micro | 1.1736580669161252 | x
+setup | compile time, ours / CTE, MatMul | 0.47512077294685995 | x
+setup | compile time, ours / CTE, Llama decode | 2.960499575065588 | x
+setup | compile time, baseline CPR / CTE, Llama decode | 3.2346746480434545 | x
+paths | CPR-M1 dispatch speedup over CTE | 3.4019464307934246 | x
+paths | CPR-M1 dispatch speedup over RTE | 24.75180095150602 | x
+paths | CPR-M1 reconfiguration speedup over CTE | 6.275060225236451 | x
+paths | CPR-M1 reconfiguration speedup over RTE | 54.124176723984476 | x
+paths | CPR-M1 reconfiguration time | 0.13115761965426512 | tau
+paths | CTE-T dispatch speedup over CTE | 1.0809847010110152 | x
+paths | CPR-M1 dispatch speedup over CTE-T | 3.1470810156810525 | x
+paths | RTE dispatch at 1 column, against CTE's at 8 | 1.1695231767724668 | x
+paths | RTE dispatch at 8 columns, against CTE's at 8 | 7.236983488072822 | x
+paths | CTE dispatch at 1 column, against CTE's at 8 | 0.4770382225423431 | x
+paths | CTE dispatch at 8 columns, against CTE's at 8 | 1.0 | x
+paths | CPR dispatch at 1 column, against CTE's at 8 | 0.58995018635488 | x
+paths | CPR dispatch at 8 columns, against CTE's at 8 | 2.9371368563538396 | x
+paths | CPR-M1 dispatch at 1 column, against CTE's at 8 | 0.16581936383209586 | x
+paths | CPR-M1 dispatch at 8 columns, against CTE's at 8 | 0.29421562524739947 | x
+paths | seven added columns lengthen CPR-M1's reconfiguration by | 0.11438839570948181 | tau
+paths | ... against what they add to CTE's | 0.22902970969667022 | x
+paths | configurations where CPR-M1 does not outperform a CP path | none |
+paths | Llama: CPR-M1 token speedup over CTE | 1.1805041185077694 | x
+paths | Llama: RTE dispatch per token, against CTE's | 2.1958869687055214 | x
+paths | Llama: CPR dispatch per token, against CTE's | 3.0756077325179403 | x
+paths | Llama: CPR-M1 dispatch per token, against CTE's | 0.8470957316642505 | x
+paths | Llama: CTE dispatch per token in CPR's run, against CTE's | 0.1930645646212925 | %
+paths | Llama: reconfiguration's share of a token, CTE | 19.23176203960407 | %
+paths | Llama: reconfiguration's share of a token, CPR-M1 | 6.634097548125549 | %
+paths | Llama: data movement CTE's build adds against CPR-M1's, share of a CTE token | 1.7928962164580846 | %
+paths | Llama: CPR-M1 reconfiguration speedup over CTE | 3.42715707020554 | x
+paths | Llama: the overlay's one-time install, share of CPR-M1's saving per token | 2.397815633493056 | %
+paths | Llama: reconfigurations per decode token | 322 | dispatch entries
+paths | Llama: reconfigurations per layer | 20 | dispatch entries
+paths | Llama: layers | 16 | layers
+paths | Llama: reconfigurations after the layers | 2 | dispatch entries
+paths | Llama: designs in a decode step | 19 | designs
+paths | Llama: designs whose data takes both input channels of a shim tile | 16 | designs
+paths | CPR-M8 against CPR-M1, Micro full array | tie |
+paths | CPR-M8 against CPR-M1, MatMul at 8 columns | tie |
+paths | Llama: CPR-M8 dispatch per token against CPR-M1's | 0.35281233951600655 | %
+ablation | step T's share of CPR's dispatch | 13.356513875556445 | %
+ablation | step R's share of CPR's dispatch | 43.76322802681211 | %
+ablation | step C's share of CPR's dispatch | 26.56256626060789 | %
+ablation | step P's share of CPR's dispatch | 5.325383987967488 | %
+ablation | step G's share of CPR's dispatch | 0.45380771660369035 | %
+ablation | step M1's share of CPR's dispatch | 0.06964075942298119 | %
+ablation | round trips' share of CPR's reconfiguration (model) | 61.58358024075391 | %
+ablation | round trips' share of CPR-T's reconfiguration (model) | 87.34802886234854 | %
+ablation | round trips' share of CPR-R's reconfiguration (model) | 85.4924078184353 | %
+ablation | round trips' share of CPR-C's reconfiguration (model) | 62.65841170974949 | %
+ablation | CP commands' share of CPR-P's reconfiguration (model) | 53.52018270290594 | %
+ablation | whole-array cost's share of CPR-P's reconfiguration (model) | 26.70918983745818 | %
+ablation | CP commands' share of CPR-G's reconfiguration (model) | 52.60545854387887 | %
+ablation | whole-array cost's share of CPR-G's reconfiguration (model) | 30.291666884348015 | %
+ablation | CP commands' share of CPR-M1's reconfiguration (model) | 51.20227259603334 | %
+ablation | whole-array cost's share of CPR-M1's reconfiguration (model) | 32.27683290810407 | %
+ablation | the overlay's reload, share of CPR's reconfiguration (model) | 24.335665097053514 | %
+ablation | CTE-T's added CP commands, share of the two resets (model) | 53.70023223895486 | %
+ablation | CTE-T's added CP commands, share of the two resets (measured times, model's reset) | 71.98037733123157 | %
+counts | RTE transfers | 0 | BDs
+counts | RTE awaits | 0 | syncs
+counts | RTE phases | 0 | phases
+counts | RTE bytes | 54308 | B
+counts | RTE busiest column | 0 | words
+counts | RTE CP commands | 0 | commands
+counts | RTE reconfiguration time, against CTE's | 8.625284026169648 | x
+counts | CTE transfers | 0 | BDs
+counts | CTE awaits | 0 | syncs
+counts | CTE phases | 0 | phases
+counts | CTE bytes | 32032 | B
+counts | CTE busiest column | 0 | words
+counts | CTE CP commands | 2304 | commands
+counts | CTE reconfiguration time, against CTE's | 1.0 | x
+counts | CTE-T transfers | 0 | BDs
+counts | CTE-T awaits | 0 | syncs
+counts | CTE-T phases | 0 | phases
+counts | CTE-T bytes | 34720 | B
+counts | CTE-T busiest column | 0 | words
+counts | CTE-T CP commands | 2976 | commands
+counts | CTE-T reconfiguration time, against CTE's | 0.9089726266380853 | x
+counts | CPR transfers | 231 | BDs
+counts | CPR awaits | 231 | syncs
+counts | CPR phases | 231 | phases
+counts | CPR bytes | 60320 | B
+counts | CPR busiest column | 1885 | words
+counts | CPR CP commands | 1155 | commands
+counts | CPR reconfiguration time, against CTE's | 3.219825617623948 | x
+counts | CPR-T transfers | 287 | BDs
+counts | CPR-T awaits | 287 | syncs
+counts | CPR-T phases | 287 | phases
+counts | CPR-T bytes | 68384 | B
+counts | CPR-T busiest column | 2137 | words
+counts | CPR-T CP commands | 1435 | commands
+counts | CPR-T reconfiguration time, against CTE's | 2.7729662875238406 | x
+counts | CPR-R transfers | 128 | BDs
+counts | CPR-R awaits | 128 | syncs
+counts | CPR-R phases | 128 | phases
+counts | CPR-R bytes | 68384 | B
+counts | CPR-R busiest column | 2137 | words
+counts | CPR-R CP commands | 640 | commands
+counts | CPR-R reconfiguration time, against CTE's | 1.2702075814066518 | x
+counts | CPR-C transfers | 128 | BDs
+counts | CPR-C awaits | 24 | syncs
+counts | CPR-C phases | 24 | phases
+counts | CPR-C bytes | 68384 | B
+counts | CPR-C busiest column | 2137 | words
+counts | CPR-C CP commands | 328 | commands
+counts | CPR-C reconfiguration time, against CTE's | 0.3580918736602428 | x
+counts | CPR-P transfers | 128 | BDs
+counts | CPR-P awaits | 24 | syncs
+counts | CPR-P phases | 3 | phases
+counts | CPR-P bytes | 68384 | B
+counts | CPR-P busiest column | 2137 | words
+counts | CPR-P CP commands | 328 | commands
+counts | CPR-P reconfiguration time, against CTE's | 0.17522677178905047 | x
+counts | CPR-G transfers | 128 | BDs
+counts | CPR-G awaits | 16 | syncs
+counts | CPR-G phases | 2 | phases
+counts | CPR-G bytes | 68384 | B
+counts | CPR-G busiest column | 2137 | words
+counts | CPR-G CP commands | 304 | commands
+counts | CPR-G reconfiguration time, against CTE's | 0.15964374631817926 | x
+counts | CPR-M1 transfers | 112 | BDs
+counts | CPR-M1 awaits | 16 | syncs
+counts | CPR-M1 phases | 2 | phases
+counts | CPR-M1 bytes | 39776 | B
+counts | CPR-M1 busiest column | 1243 | words
+counts | CPR-M1 CP commands | 272 | commands
+counts | CPR-M1 reconfiguration time, against CTE's | 0.1572523948973156 | x
+counts | CPR-M2 transfers | 104 | BDs
+counts | CPR-M2 awaits | 20 | syncs
+counts | CPR-M2 phases | 3 | phases
+counts | CPR-M2 bytes | 35008 | B
+counts | CPR-M2 busiest column | 1243 | words
+counts | CPR-M2 CP commands | 268 | commands
+counts | CPR-M2 reconfiguration time, against CTE's | 0.16148761158930783 | x
+counts | CPR-M4 transfers | 100 | BDs
+counts | CPR-M4 awaits | 18 | syncs
+counts | CPR-M4 phases | 3 | phases
+counts | CPR-M4 bytes | 32624 | B
+counts | CPR-M4 busiest column | 1243 | words
+counts | CPR-M4 CP commands | 254 | commands
+counts | CPR-M4 reconfiguration time, against CTE's | 0.1626516106399536 | x
+counts | CPR-M8 transfers | 98 | BDs
+counts | CPR-M8 awaits | 17 | syncs
+counts | CPR-M8 phases | 3 | phases
+counts | CPR-M8 bytes | 31432 | B
+counts | CPR-M8 busiest column | 1243 | words
+counts | CPR-M8 CP commands | 247 | commands
+counts | CPR-M8 reconfiguration time, against CTE's | 0.15797197513902272 | x
+counts | CPR-M1 CP commands, Micro at 1 column (micro/columns) | 34 | commands
+counts | CPR-M1 CP commands, Micro at 8 columns (micro/columns) | 272 | commands
+counts | RTE image records | 2796 | records
+payload | CPR's reconfiguration overtakes CTE's at | 26.42531412039302 | KB
+payload | CPR's reconfiguration overtakes CTE-T's at | 27.39230511469217 | KB
+payload | CPR's cost per padding KB against CTE's | 0.3252066318068477 | x
+payload | CTE-T's cost per padding KB against CTE's | 0.990848178208302 | x
+payload | CPR-M1's reconfiguration at 2 KB against no padding | 0.31399406373489036 | %
+payload | CPR-M1's reconfiguration at 4 KB against no padding | 0.4087847244850007 | %
+payload | CPR-M1's reconfiguration at 8 KB against no padding | -0.22453537765191323 | %
+payload | CPR-M1's reconfiguration at 16 KB against no padding | 6.000841267114132 | %
+payload | CPR-M1's reconfiguration at 32 KB against no padding | 10.81146730018423 | %
+payload | CPR-M1's reconfiguration at 62 KB against no padding | 34.61517953943585 | %
+payload | CPR-M1 against CTE at 62 KB | 43.22918656286171 | x
+payload | column multicast shortens CPR-G at 62 KB by | 54.83743376305361 | %
+payload | MatMul: CPR-M1's saving against CPR-G at C2 | 9.694148653531498 | %
+payload | MatMul: span's saving against CPR-G at C2 | 6.505983123977199 | %
+payload | MatMul: CPR-M1's saving against CPR-G at C4 | 13.515784999420365 | %
+payload | MatMul: span's saving against CPR-G at C4 | 10.444762162371045 | %
+payload | MatMul: CPR-M1's saving against CPR-G at C6 | 10.341780652458166 | %
+payload | MatMul: span's saving against CPR-G at C6 | 9.330223023362638 | %
+payload | MatMul: CPR-M1's saving against CPR-G at C8 | 7.266086993449505 | %
+payload | MatMul: span's saving against CPR-G at C8 | 7.557516110881057 | %
+payload | MatMul at 8 columns, span's reconfiguration | 0.13552424836942106 | tau
+payload | MatMul at 8 columns, CPR-G's reconfiguration | 0.14660385860247652 | tau
+payload | MatMul at 2 columns, span against CPR-G | tie |
+payload | MatMul at 8 columns, CPR-G: CP commands | 304 | commands
+payload | MatMul at 8 columns, CPR-G: block-write commands | 128 | commands
+payload | MatMul at 8 columns, span: CP commands | 247 | commands
+payload | MatMul at 8 columns, span: block-write commands | 98 | commands
+payload | MatMul at 8 columns, span cuts the control bytes by | 70.54435483870968 | %
+payload | MatMul at 8 columns, span's saving against CPR-G (model) | 3.300903620204201 | us
+payload | MatMul at 8 columns, span's saving against CPR-G (model): CP commands | 3.495376384732488 | us
+payload | MatMul at 8 columns, span's saving against CPR-G (model): round trips | -0.19218364722440207 | us
+payload | MatMul at 8 columns, span's saving against CPR-G (model): streaming | -0.0022891173038850354 | us
+payload | Micro full array, CPR-M1 cuts the control bytes against CPR-G by | 41.83434721572298 | %
+payload | Micro full array, span cuts the control bytes against CPR-G by | 54.03603182030885 | %
+payload | CPR-M1's busiest column at 2 KB | 2011 | words
+payload | CPR-M1's busiest column at 4 KB | 2779 | words
+payload | CPR-M1's busiest column at 8 KB | 4315 | words
+payload | CPR-M1's busiest column at 16 KB | 7387 | words
+payload | CPR-M1's busiest column at 32 KB | 13531 | words
+payload | CPR-M1's busiest column at 62 KB | 25051 | words
+payload | a full-array phase streams about | 8963.957850064007 | words
+payload | Llama's busiest column | 4145 | words
+payload | the longest stream past its round trip | 0.007938148666289878 | tau
+overlay | rule slots, the most in any build | 146 | slots
+overlay | rule slots, share of 4,224 | 3.456439393939394 | %
+model | reconfiguration times tested | 180 | times
+model | MAPE | 8.289263003456606 | %
+model | median absolute percentage error | 4.375771595004893 | %
+model | MAE | 7.813597393018529 | us
+model | MAE, in tau | 0.02432299322403982 | tau
+model | bias | -3.801839405826737 | %
+model | within 10% | 76.66666666666667 | %
+model | largest relative error | 53.4560164092684 | %
+model | largest relative error at | model-test/micro:R_cpr-m1_rows5_C1 |
+model | path ordering: pairs ordered as measured | 220 | pairs
+model | path ordering: separated pairs | 220 | pairs
+model | variant ordering: pairs ordered as measured | 34 | pairs
+model | variant ordering: separated pairs | 36 | pairs
+model | variant ordering miss, model-test/micro_rows4_C4: CPR-G measured | 14.689250000000001 | us
+model | variant ordering miss, model-test/micro_rows4_C4: CPR-G predicted | 17.303179613125387 | us
+model | variant ordering miss, model-test/micro_rows4_C4: CPR-M8 measured | 18.748749999999987 | us
+model | variant ordering miss, model-test/micro_rows4_C4: CPR-M8 predicted | 15.626591733687611 | us
+model | variant ordering miss, model-test/micro_rows4_C6: CPR-M1 measured | 21.444500000000005 | us
+model | variant ordering miss, model-test/micro_rows4_C6: CPR-M1 predicted | 19.94900460149433 | us
+model | variant ordering miss, model-test/micro_rows4_C6: CPR-M8 measured | 22.796999999999997 | us
+model | variant ordering miss, model-test/micro_rows4_C6: CPR-M8 predicted | 19.475078843968433 | us
+model | Llama saving per token, predicted | 19.018929601433978 | ms
+model | Llama saving per token, measured | 18.618469500000007 | ms
+model | Llama saving per token, error | 2.1508755133389013 | %
+model | without the command costs: MAPE | 26.503719465235804 | %
+model | without the cost by tile: MAPE | 8.948673835346602 | %
+model | without the round trip: MAPE | 21.555751588977305 | %
+model | without streaming: MAPE | 13.036149770269622 | %
+model | without the whole-array cost: MAPE | 11.786241724039485 | %
+model | without the in-band cost: MAPE | 8.927922418378408 | %
+model | shortest reconfiguration time tested | 0.019018298438955517 | tau
+model | longest reconfiguration time tested | 8.656105614670503 | tau
+model | outside 10% and outside the resolution | 18 | times
+model | outside 10% and outside the resolution, over-predicted | 1 | times
+model | outside 10% and outside the resolution, the longest | 1.1252804533636116 | tau
+model | median error, RTE | 0.4801271887750606 | %
+model | outside 10% and outside the resolution, RTE | 0 | times
+model | median error, CTE | 1.624305119466337 | %
+model | outside 10% and outside the resolution, CTE | 1 | times
+model | median error, CTE-T | 7.705987960340662 | %
+model | outside 10% and outside the resolution, CTE-T | 5 | times
+model | median error, CPR | 2.097447878240189 | %
+model | outside 10% and outside the resolution, CPR | 0 | times
+model | median error, CPR-T to CPR-M8 | 8.163065669688214 | %
+model | outside 10% and outside the resolution, CPR-T to CPR-M8 | 12 | times
+model | CTE-T outside 10% and outside the resolution: the shortest dispatch | 0.2942287503317191 | tau
+model | CTE-T: the longest dispatch below that | 0.23568510778047477 | tau
+model | MatMul at 4 columns, CPR-G: predicted minus measured | -6.664573270040421 | us
+model | MatMul at 4 columns, CPR-M1: predicted minus measured | -5.674623172337164 | us
+model | MatMul at 4 columns, CPR-M4: predicted minus measured | -5.269303639876725 | us
+model | MatMul at 5 columns, CPR-G: predicted minus measured | -6.566004319984387 | us
+model | MatMul at 5 columns, CPR-M1: predicted minus measured | -6.285444406362508 | us
+model | MatMul at 5 columns, CPR-M5: predicted minus measured | -5.749015057983428 | us
+model | MatMul at 6 columns, CPR-G: predicted minus measured | -10.461046723178825 | us
+model | MatMul at 6 columns, CPR-M1: predicted minus measured | -9.801105230245454 | us
+model | MatMul at 6 columns, CPR-M6: predicted minus measured | -9.430231364123728 | us
+model | MatMul at 7 columns, CPR-G: predicted minus measured | -10.285134277416049 | us
+model | MatMul at 7 columns, CPR-M1: predicted minus measured | -9.43803944177833 | us
+model | MatMul at 7 columns, CPR-M7: predicted minus measured | -9.307512232952277 | us
+model | bias outside the patterns | -0.778201733505964 | %
+model | CPR-T to CPR-M8: reconfiguration times | 86 | times
+model | CPR-T to CPR-M8: median time | 0.08252819319939018 | tau
+model | CPR-T to CPR-M8: within their design's resolution | 63 | times
+constants | kappa_M | 1.9762612017565795 | kappa_R
+constants | kappa_B | 1.1257325545966697 | kappa_R
+constants | kappa_v | 0.08202457171375806 | kappa_R
+constants | kappa_P | 0.4827244288025063 | kappa_R
+constants | d_k (largest) | 0.40256435431468424 | kappa_R
+constants | d_k at column 7, row 2 (largest) | 0.1376744974829514 | kappa_R
+constants | d_k at column 0, row 5 (largest) | 0.22248161305294764 | kappa_R
+constants | kappa_a | 5.919962371825148 | kappa_R
+constants | alpha | 43.58347248264268 | kappa_R
+constants | beta | 0.014645643216768927 | kappa_R
+constants | lambda_B | 22.237663675857345 | kappa_R
+constants | lambda_R | 12.307994010991148 | kappa_R
+constants | lambda_M | 25.977106316144955 | kappa_R
+constants | lambda_N | 3.9476354482663307 | kappa_R
+constants | lambda_v | 0.018160483201410484 | kappa_R
+constants | epsilon | 125.43590376328116 | kappa_R
+constants | delta | 21.659990566550206 | kappa_R
+constants | L_W (W = 1..8), smallest | 590.7467552765237 | kappa_R
+constants | L_W (W = 1..8), largest | 841.3615922125776 | kappa_R
+constants | phi_h, smallest | -9.876975035555692 | kappa_R
+constants | phi_h, largest | 248.1810857100093 | kappa_R
+constants | a skipped image load | 2.0412240765929055 | kappa_R
+constants | a word multicast within one column against unicast, the farthest from 1 at 1-8 columns | 1.0113911803990698 | x
+constants | a word multicast across columns against unicast, the most at 2-8 columns | 2.3069406753367216 | x
+levels | whole-array, CPR-G at 3 rows: dispatches at the higher level | 2.8333333333333335 | %
+levels | whole-array, CPR-G at 4 rows: dispatches at the higher level | 4.604166666666667 | %
+levels | whole-array, CPR-G at 5 rows: dispatches at the higher level | 46.395833333333336 | %
+levels | whole-array, CPR-G at 6 rows: dispatches at the higher level | 99.16666666666667 | %
+levels | whole-array, CPR-G at 5 rows: the higher level above the lower | 281.17042379235255 | kappa_R
+levels | whole-array, CPR-G at 6 rows: the higher level above the lower | 217.8499767931736 | kappa_R
+levels | whole-array, CPR-M1 at 3 rows: dispatches at the higher level | 2.6666666666666665 | %
+levels | whole-array, CPR-M1 at 4 rows: dispatches at the higher level | 4.520833333333333 | %
+levels | whole-array, CPR-M1 at 5 rows: dispatches at the higher level | 25.604166666666668 | %
+levels | whole-array, CPR-M1 at 6 rows: dispatches at the higher level | 80.70833333333333 | %
+levels | whole-array, CPR-M1 at 5 rows: the higher level above the lower | 311.7078082045057 | kappa_R
+levels | whole-array, CPR-M1 at 6 rows: the higher level above the lower | 246.74628869292061 | kappa_R
+levels | whole-array, CPR-M8 at 3 rows: dispatches at the higher level | 3.25 | %
+levels | whole-array, CPR-M8 at 4 rows: dispatches at the higher level | 3.5208333333333335 | %
+levels | whole-array, CPR-M8 at 5 rows: dispatches at the higher level | 16.208333333333332 | %
+levels | whole-array, CPR-M8 at 6 rows: dispatches at the higher level | 84.89583333333333 | %
+levels | whole-array, CPR-M8 at 5 rows: the higher level above the lower | 321.09359134563925 | kappa_R
+levels | whole-array, CPR-M8 at 6 rows: the higher level above the lower | 244.7213395694242 | kappa_R
+levels | CPR-M1 at 8 columns, 4 rows: dispatches at the higher level | 5.375 | %
+levels | CPR-M1 at 8 columns, 5 rows: dispatches at the higher level | 33.541666666666664 | %
+levels | CPR-M1 at 8 columns, 5 rows: the higher level above the lower | 305.3738441215324 | kappa_R
+levels | CPR-M1 at 8 columns, 6 rows: dispatches at the higher level | 73.25 | %
+levels | CPR-M1 at 8 columns, 6 rows: the higher level above the lower | 255.2683494591024 | kappa_R

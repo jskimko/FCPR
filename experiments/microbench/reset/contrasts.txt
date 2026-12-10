@@ -1,0 +1,8 @@
+reset_w1 rst_w1 nop_w1
+reset_w2 rst_w2 nop_w2
+reset_w3 rst_w3 nop_w3
+reset_w4 rst_w4 nop_w4
+reset_w5 rst_w5 nop_w5
+reset_w6 rst_w6 nop_w6
+reset_w7 rst_w7 nop_w7
+reset_w8 rst_w8 nop_w8

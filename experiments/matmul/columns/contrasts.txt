@@ -1,0 +1,64 @@
+R_cpr-g_C1 cpr-g_C1 cpr-g-run-only_C1
+R_cpr-m1_C1 cpr-m1_C1 cpr-g-run-only_C1
+runcheck_cpr-g_C1 cpr-g-run-only_C1 cte-t-run-only_C1
+R_cte_C1 cte_C1 cte-run-only_C1
+R_cte-t_C1 cte-t_C1 cte-run-only_C1
+ratio speedup_cte_cpr-m1_C1 cte_C1 cpr-m1_C1
+runcheck_cte_C1 cte-run-only_C1 cte-t-run-only_C1
+R_cpr-g_C2 cpr-g_C2 cpr-g-run-only_C2
+R_cpr-m1_C2 cpr-m1_C2 cpr-g-run-only_C2
+R_cpr-m2_C2 cpr-m2_C2 cpr-g-run-only_C2
+runcheck_cpr-g_C2 cpr-g-run-only_C2 cte-t-run-only_C2
+R_cte_C2 cte_C2 cte-run-only_C2
+R_cte-t_C2 cte-t_C2 cte-run-only_C2
+ratio speedup_cte_cpr-m1_C2 cte_C2 cpr-m1_C2
+runcheck_cte_C2 cte-run-only_C2 cte-t-run-only_C2
+R_cpr-g_C4 cpr-g_C4 cpr-g-run-only_C4
+R_cpr-m1_C4 cpr-m1_C4 cpr-g-run-only_C4
+R_cpr-m4_C4 cpr-m4_C4 cpr-g-run-only_C4
+runcheck_cpr-g_C4 cpr-g-run-only_C4 cte-t-run-only_C4
+R_cte_C4 cte_C4 cte-run-only_C4
+R_cte-t_C4 cte-t_C4 cte-run-only_C4
+ratio speedup_cte_cpr-m1_C4 cte_C4 cpr-m1_C4
+runcheck_cte_C4 cte-run-only_C4 cte-t-run-only_C4
+R_cpr-g_C5 cpr-g_C5 cpr-g-run-only_C5
+R_cpr-m1_C5 cpr-m1_C5 cpr-g-run-only_C5
+R_cpr-m5_C5 cpr-m5_C5 cpr-g-run-only_C5
+runcheck_cpr-g_C5 cpr-g-run-only_C5 cte-t-run-only_C5
+R_cte_C5 cte_C5 cte-run-only_C5
+R_cte-t_C5 cte-t_C5 cte-run-only_C5
+ratio speedup_cte_cpr-m1_C5 cte_C5 cpr-m1_C5
+runcheck_cte_C5 cte-run-only_C5 cte-t-run-only_C5
+R_cpr-g_C6 cpr-g_C6 cpr-g-run-only_C6
+R_cpr-m1_C6 cpr-m1_C6 cpr-g-run-only_C6
+R_cpr-m6_C6 cpr-m6_C6 cpr-g-run-only_C6
+runcheck_cpr-g_C6 cpr-g-run-only_C6 cte-t-run-only_C6
+R_cte_C6 cte_C6 cte-run-only_C6
+R_cte-t_C6 cte-t_C6 cte-run-only_C6
+ratio speedup_cte_cpr-m1_C6 cte_C6 cpr-m1_C6
+runcheck_cte_C6 cte-run-only_C6 cte-t-run-only_C6
+R_cpr-g_C7 cpr-g_C7 cpr-g-run-only_C7
+R_cpr-m1_C7 cpr-m1_C7 cpr-g-run-only_C7
+R_cpr-m7_C7 cpr-m7_C7 cpr-g-run-only_C7
+runcheck_cpr-g_C7 cpr-g-run-only_C7 cte-t-run-only_C7
+R_cte_C7 cte_C7 cte-run-only_C7
+R_cte-t_C7 cte-t_C7 cte-run-only_C7
+ratio speedup_cte_cpr-m1_C7 cte_C7 cpr-m1_C7
+runcheck_cte_C7 cte-run-only_C7 cte-t-run-only_C7
+R_cpr-g_C8 cpr-g_C8 cpr-g-run-only_C8
+R_cpr-m1_C8 cpr-m1_C8 cpr-g-run-only_C8
+R_cpr-m2_C8 cpr-m2_C8 cpr-g-run-only_C8
+R_cpr-m4_C8 cpr-m4_C8 cpr-g-run-only_C8
+R_cpr-m8_C8 cpr-m8_C8 cpr-g-run-only_C8
+runcheck_cpr-g_C8 cpr-g-run-only_C8 cte-t-run-only_C8
+R_cte_C8 cte_C8 cte-run-only_C8
+R_cte-t_C8 cte-t_C8 cte-run-only_C8
+ratio speedup_cte_cpr-m1_C8 cte_C8 cpr-m1_C8
+runcheck_cte_C8 cte-run-only_C8 cte-t-run-only_C8
+R_rte_C1 rte_C1 cte-run-only-with-rte_C1
+R_rte_C2 rte_C2 cte-run-only-with-rte_C2
+R_rte_C4 rte_C4 cte-run-only-with-rte_C4
+R_rte_C5 rte_C5 cte-run-only-with-rte_C5
+R_rte_C6 rte_C6 cte-run-only-with-rte_C6
+R_rte_C7 rte_C7 cte-run-only-with-rte_C7
+R_rte_C8 rte_C8 cte-run-only-with-rte_C8

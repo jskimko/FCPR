@@ -1,0 +1,13 @@
+rte 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=loadpdi COLS=8 WARMUP=20 ITERS=30 path=RTE cols=8 pad=0 build=rte
+cte 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=fused_bw COLS=8 WARMUP=20 ITERS=30 path=CTE cols=8 pad=0 build=cte
+cte-t 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=write32 COLS=8 WARMUP=20 ITERS=30 path=CTE-T cols=8 pad=0 build=cte-t
+cpr 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=fused_cp COLS=8 WARMUP=20 ITERS=30 path=CPR cols=8 pad=0 build=cpr
+cpr-g 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 COLS=8 WARMUP=20 ITERS=30 path=CPR-G mcast=off cols=8 pad=0 build=cpr-g
+cpr-m1 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=column COLS=8 WARMUP=20 ITERS=30 path=CPR-M1 mcast=column cols=8 pad=0 build=cpr-m1
+cpr-m8 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=span COLS=8 WARMUP=20 ITERS=30 path=CPR-M8 mcast=span cols=8 pad=0 build=cpr-m8
+cte-run-only 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=fused_bw COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=8 pad=0 kind=run-only build=cte-run-only
+cpr-g-run-only 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CPR-G mcast=off cols=8 pad=0 kind=run-only build=cpr-g-run-only
+cpr-m1-run-only 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=column COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CPR-M1 mcast=column cols=8 pad=0 kind=run-only build=cpr-m1-run-only
+cpr-m8-run-only 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 CTRL_MCAST=span COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CPR-M8 mcast=span cols=8 pad=0 kind=run-only build=cpr-m8-run-only
+cte-t-run-only 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=write32 COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T cols=8 pad=0 kind=run-only build=cte-t-run-only
+cpr-run-only 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 METHOD=fused_cp COLS=8 DATA=1 DATA_ENTRY=1 WARMUP=20 ITERS=30 path=CPR cols=8 pad=0 kind=run-only build=cpr-run-only

@@ -1,0 +1,51 @@
+m5_base 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=base build=m5_base
+m5_nop 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 EMPTY_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=nop build=m5_base
+m5_write_64 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=write:64 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=write n=64 build=m5_write_64
+m5_write_128 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=write:128 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=write n=128 build=m5_write_128
+m5_write_256 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=write:256 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=write n=256 build=m5_write_256
+m5_mask_64 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=mask:64 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=mask n=64 build=m5_mask_64
+m5_mask_128 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=mask:128 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=mask n=128 build=m5_mask_128
+m5_mask_256 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=mask:256 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=mask n=256 build=m5_mask_256
+m5_maskshim_64 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=maskshim:64 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=maskshim n=64 build=m5_maskshim_64
+m5_maskshim_128 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=maskshim:128 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=maskshim n=128 build=m5_maskshim_128
+m5_maskshim_256 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=maskshim:256 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=maskshim n=256 build=m5_maskshim_256
+m5_bd_16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=bd:16 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bd n=16 build=m5_bd_16
+m5_bd_64 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=bd:64 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bd n=64 build=m5_bd_64
+m5_bd_128 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=bd:128 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bd n=128 build=m5_bd_128
+m5_bdpatch_16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=bdpatch:16 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bdpatch n=16 build=m5_bdpatch_16
+m5_bdpatch_64 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=bdpatch:64 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bdpatch n=64 build=m5_bdpatch_64
+m5_bdpatch_128 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=bdpatch:128 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bdpatch n=128 build=m5_bdpatch_128
+m5_bw4_16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=bw:16:4 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw n=16 words=4 build=m5_bw4_16
+m5_bw4_64 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=bw:64:4 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw n=64 words=4 build=m5_bw4_64
+m5_bw4_128 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=bw:128:4 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw n=128 words=4 build=m5_bw4_128
+m5_bw25_16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=bw:16:25 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw n=16 words=25 build=m5_bw25_16
+m5_bw50_16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=bw:16:50 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw n=16 words=50 build=m5_bw50_16
+m5_bw100_16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=1 NUM=8 PAD=0 METHOD=write32 DATA=1 PROBE_CP=bw:16:100 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw n=16 words=100 build=m5_bw100_16
+ta_c1_P1024_base 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=base cols=1 pad=1024 build=ta_c1_P1024_base
+ta_c1_L4_N16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:16:4 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=1 words=4 n=16 build=ta_c1_L4_N16
+ta_c1_L4_N64 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:64:4 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=1 words=4 n=64 build=ta_c1_L4_N64
+ta_c1_L16_N16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:16:16 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=1 words=16 n=16 build=ta_c1_L16_N16
+ta_c1_L16_N64 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:64:16 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=1 words=16 n=64 build=ta_c1_L16_N64
+ta_c1_L64_N16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:16:64 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=1 words=64 n=16 build=ta_c1_L64_N16
+ta_c1_L64_N64 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:64:64 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=1 words=64 n=64 build=ta_c1_L64_N64
+ta_c1_L256_N16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:16:256 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=1 words=256 n=16 build=ta_c1_L256_N16
+ta_c1_L256_N64 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:64:256 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=1 words=256 n=64 build=ta_c1_L256_N64
+ta_c1_L1024_N16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:16:1024 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=1 words=1024 n=16 build=ta_c1_L1024_N16
+ta_c1_L1024_N64 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:64:1024 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=1 words=1024 n=64 build=ta_c1_L1024_N64
+ta_c1_P16048_base 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=16048 METHOD=write32 DATA=1 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=base cols=1 pad=16048 build=ta_c1_P16048_base
+ta_c1_L16048_N4 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=16048 METHOD=write32 DATA=1 PROBE_CP=bw:4:16048 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=1 words=16048 n=4 build=ta_c1_L16048_N4
+ta_c1_L16048_N16 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=16048 METHOD=write32 DATA=1 PROBE_CP=bw:16:16048 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=1 words=16048 n=16 build=ta_c1_L16048_N16
+ta_c8_P1024_base 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=base cols=8 pad=1024 build=ta_c8_P1024_base
+ta_c8_L4_N16 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:16:4 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=8 words=4 n=16 build=ta_c8_L4_N16
+ta_c8_L4_N64 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:64:4 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=8 words=4 n=64 build=ta_c8_L4_N64
+ta_c8_L16_N16 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:16:16 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=8 words=16 n=16 build=ta_c8_L16_N16
+ta_c8_L16_N64 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:64:16 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=8 words=16 n=64 build=ta_c8_L16_N64
+ta_c8_L64_N16 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:16:64 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=8 words=64 n=16 build=ta_c8_L64_N16
+ta_c8_L64_N64 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:64:64 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=8 words=64 n=64 build=ta_c8_L64_N64
+ta_c8_L256_N16 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:16:256 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=8 words=256 n=16 build=ta_c8_L256_N16
+ta_c8_L256_N64 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:64:256 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=8 words=256 n=64 build=ta_c8_L256_N64
+ta_c8_L1024_N16 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:16:1024 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=8 words=1024 n=16 build=ta_c8_L1024_N16
+ta_c8_L1024_N64 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=1024 METHOD=write32 DATA=1 PROBE_CP=bw:64:1024 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=8 words=1024 n=64 build=ta_c8_L1024_N64
+ta_c8_P16048_base 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=16048 METHOD=write32 DATA=1 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=base cols=8 pad=16048 build=ta_c8_P16048_base
+ta_c8_L16048_N4 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=16048 METHOD=write32 DATA=1 PROBE_CP=bw:4:16048 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=8 words=16048 n=4 build=ta_c8_L16048_N4
+ta_c8_L16048_N16 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=16048 METHOD=write32 DATA=1 PROBE_CP=bw:16:16048 CFG_ENTRY=1 WARMUP=20 ITERS=30 path=CTE-T kind=bw cols=8 words=16048 n=16 build=ta_c8_L16048_N16

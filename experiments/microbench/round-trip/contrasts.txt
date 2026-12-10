@@ -1,0 +1,2 @@
+slope phase8_r1 0=tr8_r1_k0 1=tr8_r1_k1 2=tr8_r1_k2 4=tr8_r1_k4 8=tr8_r1_k8 16=tr8_r1_k16 32=tr8_r1_k32 64=tr8_r1_k64 128=tr8_r1_k128
+slope phase8_r4 0=tr8_r4_k0 1=tr8_r4_k1 2=tr8_r4_k2 4=tr8_r4_k4 8=tr8_r4_k8 16=tr8_r4_k16 32=tr8_r4_k32 64=tr8_r4_k64 128=tr8_r4_k128

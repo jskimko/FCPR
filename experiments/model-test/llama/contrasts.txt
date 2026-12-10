@@ -1,0 +1,11 @@
+saving_rte cte rte
+ratio speedup_cte_rte cte rte
+saving_cte-t cte cte-t
+ratio speedup_cte_cte-t cte cte-t
+saving_cpr-g cte cpr-g
+ratio speedup_cte_cpr-g cte cpr-g
+saving_cpr-m1 cte cpr-m1
+ratio speedup_cte_cpr-m1 cte cpr-m1
+saving_cpr-m8 cte cpr-m8
+ratio speedup_cte_cpr-m8 cte cpr-m8
+teardown-saving_cte-t cte cte-t

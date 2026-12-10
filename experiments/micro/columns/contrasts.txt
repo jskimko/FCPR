@@ -1,0 +1,94 @@
+R_rte_C1 rte_C1 cte-run-only_C1
+R_cte_C1 cte_C1 cte-run-only_C1
+R_cte-t_C1 cte-t_C1 cte-run-only_C1
+R_cpr_C1 cpr_C1 cte-run-only_C1
+R_cpr-g_C1 cpr-g_C1 cpr-m1-run-only_C1
+R_cpr-m1_C1 cpr-m1_C1 cpr-m1-run-only_C1
+R_cpr-m8_C1 cpr-m8_C1 cpr-m1-run-only_C1
+runcheck_cpr-g_C1 cpr-g-run-only_C1 cte-run-only_C1
+runcheck_cpr-m1_C1 cpr-m1-run-only_C1 cte-run-only_C1
+runcheck_cpr-m8_C1 cpr-m8-run-only_C1 cte-run-only_C1
+R_rte_C2 rte_C2 cte-run-only_C2
+R_cte_C2 cte_C2 cte-run-only_C2
+R_cte-t_C2 cte-t_C2 cte-run-only_C2
+R_cpr_C2 cpr_C2 cte-run-only_C2
+R_cpr-g_C2 cpr-g_C2 cpr-m1-run-only_C2
+R_cpr-m1_C2 cpr-m1_C2 cpr-m1-run-only_C2
+R_cpr-m8_C2 cpr-m8_C2 cpr-m1-run-only_C2
+runcheck_cpr-g_C2 cpr-g-run-only_C2 cte-run-only_C2
+runcheck_cpr-m1_C2 cpr-m1-run-only_C2 cte-run-only_C2
+runcheck_cpr-m8_C2 cpr-m8-run-only_C2 cte-run-only_C2
+R_rte_C3 rte_C3 cte-run-only_C3
+R_cte_C3 cte_C3 cte-run-only_C3
+R_cte-t_C3 cte-t_C3 cte-run-only_C3
+R_cpr_C3 cpr_C3 cte-run-only_C3
+R_cpr-g_C3 cpr-g_C3 cpr-m1-run-only_C3
+R_cpr-m1_C3 cpr-m1_C3 cpr-m1-run-only_C3
+R_cpr-m8_C3 cpr-m8_C3 cpr-m1-run-only_C3
+runcheck_cpr-g_C3 cpr-g-run-only_C3 cte-run-only_C3
+runcheck_cpr-m1_C3 cpr-m1-run-only_C3 cte-run-only_C3
+runcheck_cpr-m8_C3 cpr-m8-run-only_C3 cte-run-only_C3
+R_rte_C4 rte_C4 cte-run-only_C4
+R_cte_C4 cte_C4 cte-run-only_C4
+R_cte-t_C4 cte-t_C4 cte-run-only_C4
+R_cpr_C4 cpr_C4 cte-run-only_C4
+R_cpr-g_C4 cpr-g_C4 cpr-m1-run-only_C4
+R_cpr-m1_C4 cpr-m1_C4 cpr-m1-run-only_C4
+R_cpr-m8_C4 cpr-m8_C4 cpr-m1-run-only_C4
+runcheck_cpr-g_C4 cpr-g-run-only_C4 cte-run-only_C4
+runcheck_cpr-m1_C4 cpr-m1-run-only_C4 cte-run-only_C4
+runcheck_cpr-m8_C4 cpr-m8-run-only_C4 cte-run-only_C4
+R_rte_C5 rte_C5 cte-run-only_C5
+R_cte_C5 cte_C5 cte-run-only_C5
+R_cte-t_C5 cte-t_C5 cte-run-only_C5
+R_cpr_C5 cpr_C5 cte-run-only_C5
+R_cpr-g_C5 cpr-g_C5 cpr-m1-run-only_C5
+R_cpr-m1_C5 cpr-m1_C5 cpr-m1-run-only_C5
+R_cpr-m8_C5 cpr-m8_C5 cpr-m1-run-only_C5
+runcheck_cpr-g_C5 cpr-g-run-only_C5 cte-run-only_C5
+runcheck_cpr-m1_C5 cpr-m1-run-only_C5 cte-run-only_C5
+runcheck_cpr-m8_C5 cpr-m8-run-only_C5 cte-run-only_C5
+R_rte_C6 rte_C6 cte-run-only_C6
+R_cte_C6 cte_C6 cte-run-only_C6
+R_cte-t_C6 cte-t_C6 cte-run-only_C6
+R_cpr_C6 cpr_C6 cte-run-only_C6
+R_cpr-g_C6 cpr-g_C6 cpr-m1-run-only_C6
+R_cpr-m1_C6 cpr-m1_C6 cpr-m1-run-only_C6
+R_cpr-m8_C6 cpr-m8_C6 cpr-m1-run-only_C6
+runcheck_cpr-g_C6 cpr-g-run-only_C6 cte-run-only_C6
+runcheck_cpr-m1_C6 cpr-m1-run-only_C6 cte-run-only_C6
+runcheck_cpr-m8_C6 cpr-m8-run-only_C6 cte-run-only_C6
+R_rte_C7 rte_C7 cte-run-only_C7
+R_cte_C7 cte_C7 cte-run-only_C7
+R_cte-t_C7 cte-t_C7 cte-run-only_C7
+R_cpr_C7 cpr_C7 cte-run-only_C7
+R_cpr-g_C7 cpr-g_C7 cpr-m1-run-only_C7
+R_cpr-m1_C7 cpr-m1_C7 cpr-m1-run-only_C7
+R_cpr-m8_C7 cpr-m8_C7 cpr-m1-run-only_C7
+runcheck_cpr-g_C7 cpr-g-run-only_C7 cte-run-only_C7
+runcheck_cpr-m1_C7 cpr-m1-run-only_C7 cte-run-only_C7
+runcheck_cpr-m8_C7 cpr-m8-run-only_C7 cte-run-only_C7
+R_rte_C8 rte_C8 cte-run-only_C8
+R_cte_C8 cte_C8 cte-run-only_C8
+R_cte-t_C8 cte-t_C8 cte-run-only_C8
+R_cpr_C8 cpr_C8 cte-run-only_C8
+R_cpr-g_C8 cpr-g_C8 cpr-m1-run-only_C8
+R_cpr-m1_C8 cpr-m1_C8 cpr-m1-run-only_C8
+R_cpr-m8_C8 cpr-m8_C8 cpr-m1-run-only_C8
+runcheck_cpr-g_C8 cpr-g-run-only_C8 cte-run-only_C8
+runcheck_cpr-m1_C8 cpr-m1-run-only_C8 cte-run-only_C8
+runcheck_cpr-m8_C8 cpr-m8-run-only_C8 cte-run-only_C8
+growth_rte = R_rte_C8 - R_rte_C1
+slope line_rte 1=R_rte_C1 2=R_rte_C2 3=R_rte_C3 4=R_rte_C4 5=R_rte_C5 6=R_rte_C6 7=R_rte_C7 8=R_rte_C8
+growth_cte = R_cte_C8 - R_cte_C1
+slope line_cte 1=R_cte_C1 2=R_cte_C2 3=R_cte_C3 4=R_cte_C4 5=R_cte_C5 6=R_cte_C6 7=R_cte_C7 8=R_cte_C8
+growth_cte-t = R_cte-t_C8 - R_cte-t_C1
+slope line_cte-t 1=R_cte-t_C1 2=R_cte-t_C2 3=R_cte-t_C3 4=R_cte-t_C4 5=R_cte-t_C5 6=R_cte-t_C6 7=R_cte-t_C7 8=R_cte-t_C8
+growth_cpr = R_cpr_C8 - R_cpr_C1
+slope line_cpr 1=R_cpr_C1 2=R_cpr_C2 3=R_cpr_C3 4=R_cpr_C4 5=R_cpr_C5 6=R_cpr_C6 7=R_cpr_C7 8=R_cpr_C8
+growth_cpr-g = R_cpr-g_C8 - R_cpr-g_C1
+slope line_cpr-g 1=R_cpr-g_C1 2=R_cpr-g_C2 3=R_cpr-g_C3 4=R_cpr-g_C4 5=R_cpr-g_C5 6=R_cpr-g_C6 7=R_cpr-g_C7 8=R_cpr-g_C8
+growth_cpr-m1 = R_cpr-m1_C8 - R_cpr-m1_C1
+slope line_cpr-m1 1=R_cpr-m1_C1 2=R_cpr-m1_C2 3=R_cpr-m1_C3 4=R_cpr-m1_C4 5=R_cpr-m1_C5 6=R_cpr-m1_C6 7=R_cpr-m1_C7 8=R_cpr-m1_C8
+growth_cpr-m8 = R_cpr-m8_C8 - R_cpr-m8_C1
+slope line_cpr-m8 1=R_cpr-m8_C1 2=R_cpr-m8_C2 3=R_cpr-m8_C3 4=R_cpr-m8_C4 5=R_cpr-m8_C5 6=R_cpr-m8_C6 7=R_cpr-m8_C7 8=R_cpr-m8_C8

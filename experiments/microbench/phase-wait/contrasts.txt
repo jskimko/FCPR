@@ -1,0 +1,8 @@
+slope phase_w1 0=tr_w1_k0 1=tr_w1_k1 2=tr_w1_k2 4=tr_w1_k4 8=tr_w1_k8 16=tr_w1_k16 32=tr_w1_k32 64=tr_w1_k64 128=tr_w1_k128
+slope phase_w2 0=tr_w2_k0 1=tr_w2_k1 2=tr_w2_k2 4=tr_w2_k4 8=tr_w2_k8 16=tr_w2_k16 32=tr_w2_k32 64=tr_w2_k64 128=tr_w2_k128
+slope phase_w3 0=tr_w3_k0 1=tr_w3_k1 2=tr_w3_k2 4=tr_w3_k4 8=tr_w3_k8 16=tr_w3_k16 32=tr_w3_k32 64=tr_w3_k64 128=tr_w3_k128
+slope phase_w4 0=tr_w4_k0 1=tr_w4_k1 2=tr_w4_k2 4=tr_w4_k4 8=tr_w4_k8 16=tr_w4_k16 32=tr_w4_k32 64=tr_w4_k64 128=tr_w4_k128
+slope phase_w5 0=tr_w5_k0 1=tr_w5_k1 2=tr_w5_k2 4=tr_w5_k4 8=tr_w5_k8 16=tr_w5_k16 32=tr_w5_k32 64=tr_w5_k64 128=tr_w5_k128
+slope phase_w6 0=tr_w6_k0 1=tr_w6_k1 2=tr_w6_k2 4=tr_w6_k4 8=tr_w6_k8 16=tr_w6_k16 32=tr_w6_k32 64=tr_w6_k64 128=tr_w6_k128
+slope phase_w7 0=tr_w7_k0 1=tr_w7_k1 2=tr_w7_k2 4=tr_w7_k4 8=tr_w7_k8 16=tr_w7_k16 32=tr_w7_k32 64=tr_w7_k64 128=tr_w7_k128
+slope phase_w8 0=tr_w8_k0 1=tr_w8_k1 2=tr_w8_k2 4=tr_w8_k4 8=tr_w8_k8 16=tr_w8_k16 32=tr_w8_k32 64=tr_w8_k64 128=tr_w8_k128

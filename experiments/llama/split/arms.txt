@@ -1,0 +1,4 @@
+cte llama METHOD=none PROMPT_LEN=1024 NUM_TOKENS=40 WARMUP=1 path=CTE build=cte
+cpr-m1 llama METHOD=ctrlpkt_parallel_column PROMPT_LEN=1024 NUM_TOKENS=40 WARMUP=1 path=CPR-M1 mcast=column env=IRON_CTRLPKT_INIT_ONCE=1,AIECC_EXTRA_FLAGS=--ctrlpkt-merge-enable build=cpr-m1
+cte-split llama METHOD=fused_bw PROMPT_LEN=1024 NUM_TOKENS=40 WARMUP=1 path=CTE kind=split PARTS=1 build=cte-split
+cpr-m1-split llama METHOD=ctrlpkt_parallel_column PROMPT_LEN=1024 NUM_TOKENS=40 WARMUP=1 path=CPR-M1 mcast=column kind=split env=IRON_CTRLPKT_INIT_ONCE=1,AIECC_EXTRA_FLAGS=--ctrlpkt-merge-enable PARTS=1 build=cpr-m1-split

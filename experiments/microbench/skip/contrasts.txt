@@ -1,0 +1,2 @@
+slope later_skip 0=skip_R0 2=skip_R2 8=skip_R8 32=skip_R32
+two_executed_loads skip_R0 skip_nop

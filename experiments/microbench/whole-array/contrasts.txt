@@ -1,0 +1,18 @@
+phi_cpr-g_rows3_w8 = cpr-g_rows3_w8:full - cpr-g_rows3_w8:parts
+phi_cpr-g_rows4_w8 = cpr-g_rows4_w8:full - cpr-g_rows4_w8:parts
+phi_cpr-g_rows5_w8 = cpr-g_rows5_w8:full - cpr-g_rows5_w8:parts
+phi_cpr-g_rows6_w8 = cpr-g_rows6_w8:full - cpr-g_rows6_w8:parts
+phi_cpr-g_rows6_w7 = cpr-g_rows6_w7:full - cpr-g_rows6_w7:parts
+step_cpr-g_rows6_w7w8 cpr-g_rows6_w8:full cpr-g_rows6_w7:full
+phi_cpr-m1_rows3_w8 = cpr-m1_rows3_w8:full - cpr-m1_rows3_w8:parts
+phi_cpr-m1_rows4_w8 = cpr-m1_rows4_w8:full - cpr-m1_rows4_w8:parts
+phi_cpr-m1_rows5_w8 = cpr-m1_rows5_w8:full - cpr-m1_rows5_w8:parts
+phi_cpr-m1_rows6_w8 = cpr-m1_rows6_w8:full - cpr-m1_rows6_w8:parts
+phi_cpr-m1_rows6_w7 = cpr-m1_rows6_w7:full - cpr-m1_rows6_w7:parts
+step_cpr-m1_rows6_w7w8 cpr-m1_rows6_w8:full cpr-m1_rows6_w7:full
+phi_cpr-m8_rows3_w8 = cpr-m8_rows3_w8:full - cpr-m8_rows3_w8:parts
+phi_cpr-m8_rows4_w8 = cpr-m8_rows4_w8:full - cpr-m8_rows4_w8:parts
+phi_cpr-m8_rows5_w8 = cpr-m8_rows5_w8:full - cpr-m8_rows5_w8:parts
+phi_cpr-m8_rows6_w8 = cpr-m8_rows6_w8:full - cpr-m8_rows6_w8:parts
+phi_cpr-m8_rows6_w7 = cpr-m8_rows6_w7:full - cpr-m8_rows6_w7:parts
+step_cpr-m8_rows6_w7w8 cpr-m8_rows6_w8:full cpr-m8_rows6_w7:full

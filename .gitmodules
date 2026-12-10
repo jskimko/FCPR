@@ -1,0 +1,6 @@
+[submodule "submodules/mlir-aie"]
+	path = submodules/mlir-aie
+	url = https://github.com/jskimko/mlir-aie.git
+[submodule "submodules/IRON"]
+	path = submodules/IRON
+	url = https://github.com/jskimko/IRON.git

@@ -1,0 +1,24 @@
+add_B48_t1024_w_blk_x0y2 B48:t1024_w_blk_x0y2 B48:cfg
+add_B48_t1024_w_blk_x7y2 B48:t1024_w_blk_x7y2 B48:cfg
+add_B48_t1024_w_blk_x0y5 B48:t1024_w_blk_x0y5 B48:cfg
+add_B48_t1024_w_blk_x7y5 B48:t1024_w_blk_x7y5 B48:cfg
+add_B48_t1024_mw_blk_x0y2 B48:t1024_mw_blk_x0y2 B48:cfg
+add_B48_t1024_mw_blk_x7y2 B48:t1024_mw_blk_x7y2 B48:cfg
+add_B48_t1024_mw_blk_x0y5 B48:t1024_mw_blk_x0y5 B48:cfg
+add_B48_t1024_mw_blk_x7y5 B48:t1024_mw_blk_x7y5 B48:cfg
+add_B48_t1024_bw_blk_x0y2 B48:t1024_bw_blk_x0y2 B48:cfg
+add_B48_t1024_bw_blk_x7y2 B48:t1024_bw_blk_x7y2 B48:cfg
+add_B48_t1024_bw_blk_x0y5 B48:t1024_bw_blk_x0y5 B48:cfg
+add_B48_t1024_bw_blk_x7y5 B48:t1024_bw_blk_x7y5 B48:cfg
+col_r2_w B48:t1024_w_blk_x7y2 B48:t1024_w_blk_x0y2
+row_c0_w B48:t1024_w_blk_x0y5 B48:t1024_w_blk_x0y2
+inter_w = B48:t1024_w_blk_x7y5 - B48:t1024_w_blk_x7y2 - B48:t1024_w_blk_x0y5 + B48:t1024_w_blk_x0y2
+corner_w B48:t1024_w_blk_x7y5 B48:t1024_w_blk_x0y2
+col_r2_mw B48:t1024_mw_blk_x7y2 B48:t1024_mw_blk_x0y2
+row_c0_mw B48:t1024_mw_blk_x0y5 B48:t1024_mw_blk_x0y2
+inter_mw = B48:t1024_mw_blk_x7y5 - B48:t1024_mw_blk_x7y2 - B48:t1024_mw_blk_x0y5 + B48:t1024_mw_blk_x0y2
+corner_mw B48:t1024_mw_blk_x7y5 B48:t1024_mw_blk_x0y2
+col_r2_bw B48:t1024_bw_blk_x7y2 B48:t1024_bw_blk_x0y2
+row_c0_bw B48:t1024_bw_blk_x0y5 B48:t1024_bw_blk_x0y2
+inter_bw = B48:t1024_bw_blk_x7y5 - B48:t1024_bw_blk_x7y2 - B48:t1024_bw_blk_x0y5 + B48:t1024_bw_blk_x0y2
+corner_bw B48:t1024_bw_blk_x7y5 B48:t1024_bw_blk_x0y2

@@ -1,0 +1,1 @@
+entries 18-reconfig-scaling ROWS=4 NUM=8 PAD=0 COLS=8 METHOD=ctrlpkt PARALLEL=1 MERGE_ENABLE=1 DATA=1 EMPTY_ENTRY=1 WARMUP=20 ITERS=30 path=CPR-G cols=8 variants=nop+l1+l2+l4+l16+l64+l322 build=cpr-g-run-only

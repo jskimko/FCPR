@@ -1,0 +1,15 @@
+R_cpr cpr cte-run-only
+R_cpr-t cpr-t cpr-m1-run-only
+R_cpr-r cpr-r cpr-m1-run-only
+R_cpr-c cpr-c cpr-m1-run-only
+R_cpr-p cpr-p cpr-m1-run-only
+R_cpr-g cpr-g cpr-m1-run-only
+R_cpr-m1 cpr-m1 cpr-m1-run-only
+R_cpr-m8 cpr-m8 cpr-m1-run-only
+step_cpr-t cpr cpr-t
+step_cpr-r cpr-t cpr-r
+step_cpr-c cpr-r cpr-c
+step_cpr-p cpr-c cpr-p
+step_cpr-g cpr-p cpr-g
+step_cpr-m1 cpr-g cpr-m1
+step_cpr-m8 cpr-g cpr-m8

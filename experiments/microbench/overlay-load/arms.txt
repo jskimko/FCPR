@@ -1,0 +1,4 @@
+ovl_w1 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=0 METHOD=fused_cp WARMUP=20 ITERS=30 path=CPR cols=1 compose=o/e variants=o+e build=ovl_w1
+ebase_w1 18-reconfig-scaling COLS=1 PARTITION=1 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw WARMUP=20 ITERS=30 path=CTE cols=1 compose=o/e variants=o+e build=ebase_w1
+ovl_w8 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=fused_cp WARMUP=20 ITERS=30 path=CPR cols=8 compose=o/e variants=o+e build=ovl_w8
+ebase_w8 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw WARMUP=20 ITERS=30 path=CTE cols=8 compose=o/e variants=o+e build=ebase_w8

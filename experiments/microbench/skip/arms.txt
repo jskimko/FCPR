@@ -1,0 +1,5 @@
+skip_R0 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_FIXED_PARITY=1 WARMUP=20 ITERS=30 path=CTE cols=8 repeat=0 build=skip_R0
+skip_R2 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_FIXED_PARITY=1 RL_REPEAT=2 WARMUP=20 ITERS=30 path=CTE cols=8 repeat=2 build=skip_R2
+skip_R8 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_FIXED_PARITY=1 RL_REPEAT=8 WARMUP=20 ITERS=30 path=CTE cols=8 repeat=8 build=skip_R8
+skip_R32 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw RESET_ONLY=1 RL_FIXED_PARITY=1 RL_REPEAT=32 WARMUP=20 ITERS=30 path=CTE cols=8 repeat=32 build=skip_R32
+skip_nop 18-reconfig-scaling COLS=8 PARTITION=8 ROWS=4 NUM=8 PAD=0 METHOD=fused_bw DATA=1 EMPTY_ENTRY=1 WARMUP=20 ITERS=30 path=CTE cols=8 kind=nop build=nop_w8
